@@ -1,0 +1,3 @@
+Analyse eines Künstler:innen-Netzwerks in der Musikbranche <br><br>
+Dateien aktuell: Netzwerkanalyse_Opener.Rmd - nodelist_opener.csv Nodelist  - edgelist_opener Edgelist - Codebook_Opener.md Codebuch - nodelist_mit_erfolgsindex_rechnung_opener.csv Nodelist mit dem berechneten Erfolgsindex.<br><br>
+Alle Daten wurden größtenteils von Wikipedia (Wikipedia.com) erhoben, weil die Wikipedia-Artikel in tabellarischer Form Angaben zu Tourstopps, Tourdauer sowie den Vorgruppen der jeweiligen Künstler:innen lieferten. Sie enthielten außerdem Informationen über das Genre der Künstler:innen, die Grammy-, VMA-, EMA-Nominierungen und Gewinne, die Billboard Platzierungen der einzelnen Künstler:innen und den daraus berechneten Erfolgsindex. <br><br>
