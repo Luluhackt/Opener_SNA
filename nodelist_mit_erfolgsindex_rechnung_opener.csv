@@ -1,0 +1,760 @@
+id,name,listeners,alive,nationality,band,genre,grammy wins,grammy nominations,vma wins,vma nominations,ema wins,ema nominations,billboard hot 100 peak,billboard 200 peak,höchste riaa-zertifizierung,headliner,awards,charts,riaa,listeners,erfolgsindex
+brma,Bruno Mars,130665724,1,USA,2,Pop,16,36,6,31,0,4,1,1,4,3,"grammy: 0,81
+vma: 0,75
+ema: 0,41
+mittelwert: 0,66",1,1,1,"91,5"
+jubi,Justin Bieber,123866215,1,Kanada,2,Pop,2,27,5,25,15,22,1,1,4,3,"grammy: 0,69
+vma: 0,71
+ema: 0,92
+mittelwert: 0,77",1,1,1,"94,25"
+thwe,The Weeknd,112866215,1,Kanada,2,Hiphop,4,14,3,26,1,6,1,1,4,3,"grammy: 0,6
+vma: 0,7
+ema: 0,52
+mittelwert: 0,61",1,1,"0,99",90
+riha,Rihanna,110748263,1,Barbados,2,Pop,9,34,4,19,3,15,1,1,4,3,"grammy: 0,77
+vma: 0,66
+ema: 0.74
+mittelwert: 0,72",1,1,"0,99","92,75"
+shak,Shakira,102993750,1,Kolumbien,2,Latin,4,7,6,28,0,7,1,2,3,1,"grammy: 0,51
+vma: 0,74
+ema: 0,52
+mittelwert: 0,59",1,"0,75","0,99","83,25"
+mija,Michael Jackson,102258309,2,USA,2,Pop,13,38,5,19,1,4,1,1,4,1,"grammy: 0,81
+vma: 0,67
+ema: 0,45
+mittelwert: 0,64",1,1,"0,99","90,75"
+tasw,Taylor Swift,101258309,1,USA,2,Pop,14,58,29,58,10,29,1,1,4,3,"grammy: 0,87
+vma: 0,93
+ema: 0,93
+mittelwert: 0,91",1,1,"0,99","97,5"
+babu,Bad Bunny,98421585,1,Puerto Rico,2,Latin,6,16,1,17,2,11,1,1,4,1,"grammy: 0,64
+vma: 0,61
+ema: 0,66
+mittelwert: 0,64",1,1,"0,98","90,5"
+laga,Lady Gaga,97598711,1,USA,2,Pop,16,45,22,55,12,40,1,1,4,3,"grammy: 0,84
+vma: 0,9
+ema: 1
+mittelwert: 0,91",1,1,"0,98","97,25"
+argr,Ariana Grande,93663942,1,USA,2,Pop,3,20,15,65,4,38,1,1,4,3,"grammy: 0,65
+vma: 0,91
+ema: 0,95
+mittelwert: 0,84",1,1,"0,98","95,5"
+cold,Coldplay,92150715,1,UK,1,Pop,7,34,8,32,8,31,1,1,3,3,"grammy: 0,76
+vma: 0,77
+ema: 0,93
+mittelwert: 0,82",1,"0,75","0,98","88,75"
+drak,Drake,91647790,1,Kanada,2,Hiphop,5,56,3,37,2,22,1,1,4,3,"grammy: 0,84
+vma: 0,77
+ema: 0,81
+mittelwert: 0,81",1,1,"0,98","94,75"
+kape,Katy Perry,91381795,1,USA,2,Pop,0,13,7,33,6,34,1,1,4,3,"grammy: 0,54
+vma: 0,77
+ema: 0,94
+mittelwert: 0,75",1,1,"0,98","93,25"
+pibu,Pitbull,87560499,1,USA,2,Latin,2,15,3,8,3,6,1,7,4,1,"grammy: 0,59
+vma: 0,51
+ema: 0,58
+mittelwert: 0,56","0,99",1,"0,98","88,25"
+dagu,David Guetta,87128013,1,Frankreich,2,Pop,2,6,0,7,6,20,4,4,3,2,"grammy: 0,45
+vma: 0,43
+ema: 0,83
+mittelwert: 0,57","0,98","0,75","0,98",82
+edsh,Ed Sheeran,83136495,1,UK,2,Pop,4,17,2,22,5,16,1,1,4,3,"grammy: 0,63
+vma: 0,67
+ema: 0,78
+mittelwert: 0,69",1,1,"0,98","91,75"
+caha,Calvin Harris,80502694,1,Schottland,2,Pop,1,6,4,15,1,13,1,2,4,2,"grammy: 0,42
+vma: 0,62
+ema: 0,68
+mittelwert: 0,57",1,1,"0,97","88,5"
+maro,Maroon5,79434140,1,USA,1,Pop,3,13,1,8,1,5,1,1,4,3,"grammy: 0,58
+vma: 0,48
+ema: 0,49
+mittelwert: 0,52",1,1,"0,97","87,25"
+biei,Billie Eilish,77592308,1,USA,2,Pop,10,34,8,38,5,17,1,1,4,2,"grammy: 0,78
+vma: 0,8
+ema: 0,79
+mittelwert: 0,79",1,1,"0,97",94
+jbal,J Balvin,71824821,1,Kolumbien,2,Latin,0,6,5,12,3,16,1,9,4,1,"grammy: 0,4
+vma: 0,6
+ema: 0,75
+mittelwert: 0,58","0,98",1,"0,97","88,25"
+emin,Eminem,70776320,1,USA,2,Hiphop,15,47,15,68,15,33,1,1,4,1,"grammy: 0,84
+vma: 0,92
+ema: 0,98
+mittelwert: 0,91",1,1,"0,97",97
+kawe,Kanye West,69241912,1,USA,2,Hiphop,24,76,5,40,3,24,1,1,3,3,"grammy: 0,94
+vma: 0,79
+ema: 0,84
+mittelwert: 0,86",1,"0,75","0,97","89,5"
+olro,Olivia Rodrigo,68518768,1,USA,2,Pop,3,14,5,24,1,11,1,1,3,1,"grammy: 0,59
+vma: 0,7
+ema: 0,65
+mittelwert: 0,65",1,"0,75","0,97","84,25"
+sia,Sia,68311136,1,Australien,2,Pop,0,9,1,11,1,9,1,1,4,1,"grammy: 0,47
+vma: 0,53
+ema: 0,6
+mittelwert: 0,53",1,1,"0,97","87,5"
+duli,Dua Lipa,67460040,1,UK,2,Pop,3,10,2,20,2,18,2,2,4,2,"grammy: 0,54
+vma: 0,65
+ema: 0,77
+mittelwert: 0,65","0,99",1,"0,96",90
+kela,Kendrick Lamar,67354956,1,USA,2,Hiphop,27,66,12,41,2,18,1,1,4,3,"grammy: 0,93
+vma: 0,83
+ema: 0,77
+mittelwert: 0,84",1,1,"0,96",95
+sza,Sza,66334411,1,USA,2,Sonstiges,7,31,4,25,1,11,1,1,4,3,"grammy: 0,75
+vma: 0,7
+ema: 0,65
+mittelwert: 0,7",1,1,"0,96","91,5"
+bley,Black Eyed Peas,66131959,1,USA,1,Pop,6,15,2,11,2,8,1,1,4,3,"grammy: 0,63
+vma: 0,55
+ema: 0,6
+mittelwert: 0,59",1,1,"0,96","88,75"
+daya,Daddy Yankee,65510345,1,Puerto Rico,2,Latin,0,5,1,7,1,3,1,8,4,2,"grammy: 0,37
+vma: 0,46
+ema: 0,41
+mittelwert: 0,41","0,98",1,"0,96","83,75"
+hast,Harry Styles,64213153,1,UK,2,Pop,3,9,4,18,3,12,1,1,3,1,"grammy: 0,52
+vma: 0,65
+ema: 0,7
+mittelwert: 0,62",1,"0,75","0,96","83,25"
+lade,Lana Del Rey,62608894,1,USA,2,Pop,0,11,1,6,3,8,4,1,4,1,"grammy: 0,51
+vma: 0,43
+ema: 0,63
+mittelwert: 0,52","0,99",1,"0,96","86,75"
+sepa,Sean Paul ,62342194,1,Jamaica,2,Hiphop,0,6,0,3,1,5,1,7,4,1,"grammy: 0,4
+vma: 0,29
+ema: 0,49
+mittelwert: 0,39","0,99",1,"0,96","83,5"
+beyo,Beyoncé,61233482,1,USA,2,Pop,35,99,28,96,6,21,1,1,4,1,"grammy: 1
+vma: 1
+ema: 0,84
+mittelwert: 0,95",1,1,"0,96","97,75"
+zala,Zara Larsson,61172908,1,Schweden,2,Pop,0,1,1,7,5,11,6,26,3,1,"grammy: 0,14
+vma: 0,46
+ema: 0,71
+mittelwert: 0,44","0,91","0,75","0,96","76,5"
+poma,Post Malone,60914013,1,USA,2,Hiphop,0,18,6,22,1,12,1,1,4,2,"grammy: 0,6
+vma: 0,7
+ema: 0,66
+mittelwert: 0,65",1,1,"0,96","90,25"
+saca,Sabrina Carpenter,60809913,1,USA,2,Pop,2,12,6,25,1,6,1,1,3,2,"grammy: 0,55
+vma: 0,72
+ema: 0,52
+mittelwert: 0,6",1,"0,75","0,96","82,75"
+taim,Tame Impala,59693027,1,Australien,1,Rock,2,5,0,3,0,3,5,3,2,3,"grammy: 0,42
+vma: 0,29
+ema: 0,35
+mittelwert: 0,35","0,98","0,5","0,96","69,75"
+trsc,Travis Scott,58910338,1,USA,2,Hiphop,0,10,1,10,0,8,1,1,4,3,"grammy: 0,49
+vma: 0,51
+ema: 0,55
+mittelwert: 0,52",1,1,"0,96",87
+chbr,Chris Brown,58576954,1,USA,2,Hiphop,2,26,3,23,1,7,1,1,4,2,"grammy: 0,69
+vma: 0,68
+ema: 0,55
+mittelwert: 0,64",1,1,"0,96",90
+micy,Miley Cyrus,57715404,1,USA,2,Pop,3,10,3,26,2,20,1,1,4,2,"grammy: 0,54
+vma: 0,7
+ema: 0,79
+mittelwert: 0,68",1,1,"0,96",91
+juti,Justin Timberlake,56692573,1,USA,2,Pop,10,40,11,26,5,20,1,1,4,3,"grammy: 0,8
+vma: 0,75
+ema: 0,82
+mittelwert: 0,79",1,1,"0,96","93,75"
+somb,Sombr,56490387,1,USA,2,Rock,0,1,1,3,0,0,7,7,2,2,"grammy: 0,14
+vma: 0,33
+ema: 0
+mittelwert: 0,16","0,96","0,5","0,96","64,5"
+dofi,Dominic Fike,56490387,1,USA,2,Pop,0,1,0,0,0,0,16,30,2,2,"grammy: 0,14
+vma: 0
+ema: 0
+mittelwert: 0,05","0,85","0,5","0,96",59
+mado,Madonna,55872023,1,USA,2,Pop,7,28,27,84,4,19,1,1,3,1,"grammy: 0,73
+vma: 0,98
+ema: 0,8
+mittelwert: 0,84",1,"0,75","0,95","88,5"
+bubo,Burna Boy,55272197,1,Nigeria,2,Sonstiges,1,13,0,0,2,6,16,14,2,1,"grammy: 0,55
+vma: 0
+ema: 0,55
+mittelwert: 0,37","0,89","0,5","0,95","67,75"
+lipa,Linkin Park,55114620,1,USA,1,Rock,2,8,4,22,10,22,2,1,4,2,"grammy: 0,49
+vma: 0,68
+ema: 0,88
+mittelwert: 0,68",1,1,"0,95","90,75"
+shme,Shawn Mendes,54762317,1,Kanada,2,Pop,0,3,2,13,11,23,1,1,4,3,"grammy: 0,28
+vma: 0,57
+ema: 0,90
+mittelwert:  0,58",1,1,"0,95","88,25"
+sasm,Sam Smith,54462150,1,England,2,Pop,5,7,0,2,1,3,1,1,4,1,"grammy: 0,52
+vma: 0,23
+ema: 0,41
+mittelwert: 0,39",1,1,"0,95","83,5"
+adel,Adele,54393843,1,England,2,Pop,16,25,3,20,1,10,1,1,4,2,"grammy: 0,76
+vma: 0,66
+ema: 0,63
+mittelwert: 0,68",1,1,"0,95","90,75"
+arsi,Arijit Singh,54359160,1,Indien,2,Sonstiges,0,0,0,0,0,0,NA,NA,NA,1,"grammy: 0
+vma: 0
+ema: 0
+mittelwert: 0",0,0,"0,95","23,75"
+khal,Khalid,53575444,1,USA,2,Pop,0,7,1,8,0,2,3,1,4,2,"grammy: 0,42
+vma: 0,48
+ema: 0,28
+mittelwert: 0,39","0,99",1,"0,95","83,25"
+doca,Doja Cat,53564185,1,USA,2,Pop,1,19,6,27,2,16,1,2,2,2,"grammy: 0,62
+vma: 0,74
+ema: 0,75
+mittelwert: 0,7",1,"0,5","0,95","78,75"
+futu,Future,53395560,1,USA,2,Hiphop,3,15,0,11,0,2,1,1,4,3,"grammy: 0,6
+vma: 0,51
+ema: 0,28
+mittelwert: 0,46",1,1,"0,95","85,25"
+hals,Halsey,53285791,1,USA,2,Pop,0,3,1,14,2,6,1,1,4,3,"grammy: 0,28
+vma: 0,57
+ema: 0,55
+mittelwert: 0,47",1,1,"0,95","85,5"
+mars,Marshmello,53107313,1,USA,2,Pop,0,1,0,4,1,2,2,45,4,2,"grammy: 0,14
+vma: 0,33
+ema: 0,35
+mittelwert: 0,27","0,89",1,"0,95","77,75"
+imdr,Imagine Dragons,52947881,1,USA,1,Rock,1,4,1,12,1,11,3,1,4,3,"grammy: 0,37
+vma: 0,55
+ema: 0,65
+mittelwert: 0,52","0,99",1,"0,95","86,5"
+jelo,Jennifer Lopez,52940496,1,USA,2,Latin,0,2,4,24,3,10,1,1,3,1,"grammy: 0,22
+vma: 0,7
+ema: 0,66
+mittelwert: 0,53",1,"0,75","0,95","80,75"
+karg,Karol G,52636600,1,Kolumbien,2,Latin,1,3,1,11,3,9,6,1,4,2,"grammy: 0,33
+vma: 0,53
+ema: 0,65
+mittelwert: 0,5","0,98",1,"0,95","85,75"
+eljo,Elton John,52636211,1,UK,2,Rock,5,37,2,10,0,0,1,1,4,1,"grammy: 0,77
+vma: 0,53
+ema: 0
+mittelwert: 0,43",1,1,"0,95","84,5"
+armo,Arctic Monkeys,52316694,1,UK,1,Rock,0,9,0,2,0,5,70,6,3,2,"grammy: 0,47
+vma: 0,23
+ema: 0,45
+mittelwert: 0,38","0,46","0,75","0,95",68
+elgo,Ellie Goulding,52252136,1,UK,2,Pop,0,2,0,3,0,6,2,3,3,2,"grammy: 0,22
+vma: 0,29
+ema: 0,49
+mittelwert: 0,33","0,99","0,75","0,95","75,5"
+shgh,Shreya Ghoshal,52245474,1,Indien,2,Sonstiges,0,0,0,0,0,0,NA,NA,NA,1,"grammy: 0
+vma: -0
+ema: 0
+mittelwert: 0",0,0,"0,95","23,75"
+olde,Olivia Dean,52019177,1,UK,2,Pop,1,1,0,3,0,0,2,3,2,2,"grammy: 0,22
+vma: 0,29
+ema: 0
+mittelwert: 0,17","0,99","0,5","0,95","65,25"
+raal,Rauw Alejandro,51540944,1,Puerto Rico,2,Latin,0,5,0,4,0,8,14,6,4,1,"grammy: 0,37
+vma: 0,33
+ema: 0,55
+mittelwert: 0,42","0,92",1,"0,95","82,25"
+quee,Queen,51106288,2,UK,1,Rock,0,4,1,1,1,1,1,1,4,2,"grammy: 0,33
+vma: 0,23
+ema: 0,28
+mittelwert: 0,28",1,1,"0,95","80,75"
+flma,Fleetwood Mac,50927710,2,UK,1,Rock,2,7,0,0,0,0,1,1,4,2,"grammy: 0,47
+vma: 0
+ema: 0 mittelwert: 0,16",1,1,"0,95","77,75"
+ozun,Ozuna,50884448,1,Puerto Rico,2,Latin,0,0,0,3,0,3,11,7,4,2,"grammy: 0
+vma: 0,29
+ema: 0,35
+mittelwert: 0,21","0,94",1,"0,95","77,5"
+thch,The Chainsmokers,50847862,1,USA,1,Pop,1,4,1,7,1,7,1,1,4,1,"grammy: 0,37
+vma: 0,46
+ema: 0,55
+mittelwert: 0,46",1,1,"0,95","85,25"
+alke,Alicia Keys,50046061,1,USA,2,Pop,17,32,4,11,3,10,1,1,4,1,"grammy: 0,8
+vma: 0,57
+ema: 0,66
+mittelwert: 0,68",1,1,"0,95","90,75"
+prit,Pritam,49977715,1,Indien,2,Sonstiges,,0,0,0,0,0,31,NA,NA,1,"grammy: 0
+vma: 0
+ema: 0
+mittelwert: 0 ","0,35",0,"0,95","32,5"
+djsn,DJ Snake,49896357,1,Frankreich,2,Pop,0,2,1,4,0,2,4,8,4,2,"grammy: 0,22
+vma: 0,37
+ema: 0,28
+mittelwert: 0,29","0,97",1,"0,95","80,25"
+neyo,Ne Yo,49811436,1,USA,2,Pop,3,16,0,3,0,0,1,1,4,2,"grammy: 0,61
+vma: 0,29
+ema: 0
+mittelwert: 0,30",1,1,"0,95","81,25"
+jenn,JENNIE,49270514,1,Südkorea,2,Pop,0,0,0,2,0,0,5,7,2,1,"grammy: 0
+vma: 0,23
+ema: 0
+mittelwert: 0,08","0,97","0,5","0,95","62,5"
+malu,Maluma,49009451,1,Kolumbien,2,Latin,0,3,1,4,2,3,12,30,4,1,"grammy: 0,28
+vma: 0,37
+ema: 0,45
+mittelwert: 0,37","0,87",1,"0,95","79,75"
+onre,One Repubilc,48777950,1,USA,1,Rock,0,1,0,0,0,2,2,3,4,2,"grammy: 0,14
+vma: 0
+ema: 0,28
+mittelwert: 0,14","0,99",1,"0,95",77
+caca,Camila Cabello,48358731,1,Kuba,2,Pop,0,4,7,18,7,16,1,1,4,2,"grammy: 0,33
+vma: 0,67
+ema: 0,8
+mittelwert: 0,6",1,1,"0,95","88,75"
+brsp,Britney Spears,47912792,1,USA,2,Pop,1,8,6,31,8,19,1,1,4,3,"grammy: 0,47
+vma: 0,75
+ema: 0,84
+mittelwert: 0,69",1,1,"0,95",91
+chpu,Charlie Puth,47797248,1,USA,2,Pop,0,4,0,1,0,3,1,4,4,2,"grammy: 0,33
+vma: 0,14
+ema: 0,35
+mittelwert: 0,27","0,99",1,"0,95","80,25"
+doom,Don Omar,47707128,1,Puerto Rico,2,Latin,13,2,0,2,0,0,82,7,3,2,"grammy: 0,57
+vma: 0,23
+ema: 0
+mittelwert: 0,27","0,58","0,75","0,95","63,75"
+ushe,Usher,47180292,1,USA,2,Hiphop,8,24,2,18,2,9,1,1,4,3,"grammy: 0,71
+vma: 0,63
+ema: 0,63
+mittelwert: 0,66",1,1,"0,95","90,25"
+arra,A.R. Rahman,47065172,1,Indien,2,Sonstiges,2,2,0,0,0,0,15,NA,2,1,"grammy: 0,33
+vma: 0
+ema: 0
+mittelwert: 0,11 ","0,43","0,5","0,95","49,75"
+jayz,Jay Z,46933821,1,USA,2,Hiphop,25,89,14,37,2,11,1,1,3,2,"grammy: 0,97
+vma: 0,82
+ema: 0,66
+mittelwert: 0,82",1,"0,75","0,95",88
+reho,Red Hot Chili Peppers ,46816069,1,USA,1,Rock,3,12,10,32,4,14,2,1,3,3,"grammy: 0,57
+vma: 0,78
+ema: 0,74
+mittelwert: 0,70",1,"0,75","0,95",85
+nimi,Nicki Minaj,46690230,1,Trinidad und Tobago,2,Hiphop,0,12,8,25,12,29,1,1,4,2,"grammy: 0,52
+vma: 0,73
+ema: 0,94
+mittelwert: 0,73",1,1,"0,94","91,75"
+fure,Fuerza Regida,45887736,1,USA,1,Latin,0,1,0,3,0,0,22,2,4,2,"grammy: 0,14
+vma: 0,29
+ema: 0
+mittelwert: 0,14","0,89",1,"0,94","74,25"
+alwa,Alex Warren,45444061,1,USA,2,Pop,0,1,1,4,0,0,1,2,3,1,"grammy: 0,14
+vma: 0,37
+ema: 0
+mittelwert: 0,17 ",1,"0,75","0,94","71,5"
+ondi,One Direction,45421328,2,UK,1,Pop,0,0,1,4,12,16,2,1,3,3,"grammy: 0
+vma: 0,37
+ema: 0,85
+mittelwert: 0,41",1,"0,75","0,94","77,5"
+pepl,Peso Pluma,45369656,1,Mexico,2,Latin,1,2,0,5,2,4,4,3,4,1,"grammy: 0,28
+vma: 0,37
+ema: 0,49
+mittelwert: 0,38","0,98",1,"0,94","82,5"
+faru,Farruko,45250185,1,Puerto Rico,2,Latin,0,1,0,1,0,0,25,26,4,2,"grammy: 0,14
+vma: 0,14
+ema: 0
+mittelwert: 0,09 ","0,82",1,"0,94","71,25"
+liwa,Lil Wayne,44837933,1,USA,2,Hiphop,5,28,2,14,1,5,1,1,4,1,"grammy: 0,72
+vma: 0,59
+ema: 0,49
+mittelwert: 0,60",1,1,"0,94","88,5"
+kesh,Kesha,44759046,1,USA,2,Pop,0,2,0,5,1,3,1,1,4,2,"grammy: 0,22
+vma: 0,37
+ema: 0,41
+mittelwert: 0,33",1,1,"0,94","81,75"
+dipl,Diplo,44740843,1,USA,2,Hiphop,3,13,0,1,1,2,8,26,4,1,"grammy: 0,58
+vma: 0,14
+ema: 0,35
+mittelwert: 0,36","0,9",1,"0,94",80
+thne,The Neighbourhood,44219889,1,USA,1,Rock,0,0,0,1,0,0,14,13,4,2,"grammy: 0
+vma: 0,14
+ema: 0
+mittelwert: 0,05","0,91",1,"0,94","72,5"
+flri,Flo Rida,44199886,1,USA,2,Pop,0,5,0,3,0,2,1,4,4,2,"grammy: 0,37
+vma: 0,29
+ema: 0,28
+mittelwert: 0,31","0,99",1,"0,94",81
+thki,The Kid LAROI,44176822,1,Australien,2,Hiphop,0,2,0,5,0,6,1,1,4,2,"grammy: 0,22
+vma: 0,37
+ema: 0,49
+mittelwert: 0,36",1,1,"0,94","82,5"
+wikh,Wiz Khalifa,43970403,1,USA,2,Hiphop,0,10,0,5,0,7,1,1,4,3,"grammy: 0,49
+vma: 0,37
+ema: 0,52
+mittelwert: 0,46",1,1,"0,94",85
+raye,RAYE,43740855,1,UK,2,Pop,0,4,1,2,2,5,11,11,3,2,"grammy: 0,33
+vma: 0,29
+ema: 0,52
+mittelwert: 0,38 ","0,93","0,75","0,94",75
+cent,50 cent,43581191,1,USA,2,Hiphop,1,14,2,8,0,3,1,1,4,2,"grammy: 0,57
+vma: 0,50
+ema: 0,35
+mittelwert: 0,47 ",1,1,"0,94","85,25"
+doto,Don Toliver,43354747,1,USA,2,Hiphop,0,1,0,0,0,0,6,1,3,2,"grammy: 0,14
+vma: 0
+ema: 0
+mittelwert: 0,05 ","0,98","0,75","0,94",68
+radi,Radiohead,43170834,1,UK,1,Rock,3,18,1,12,0,6,34,1,3,2,"grammy: 0.63
+vma: 0,55
+ema: 0,49
+mittelwert: 0,56 ","0,84","0,75","0,94","77,25"
+puda,Puff Daddy,12416407,1,USA,2,Hiphop,3,14,2,11,0,11,1,1,3,1,"grammy: 0,59
+vma: 0,55
+ema: 0,63
+mittelwert: 0,59",1,"0,75","0,87","80,25"
+fuge,Fugees,11184720,2,USA,1,Hiphop,2,3,1,2,1,2,29,1,3,1,"grammy: 0,37
+vma: 0,29
+ema: 0,35
+mittelwert: 0,34","0,86","0,75","0,87","70,5"
+lega,Legado 7,6768039,1,USA,1,Latin,0,0,0,0,0,0,40,NA,1,1,"grammy: 0
+vma: 0
+ema: 0
+mittelwert: 0 ","0,31","0,25","0,84",35
+biti,Big Time Rush,2466173,1,USA,1,Pop,0,0,0,0,0,1,72,3,2,1,"grammy: 0
+vma: 0
+ema: 0,17
+mittelwert: 0,06 ","0,64","0,5","0,79","49,75"
+paba,Paul Banks,63725,1,USA,2,Rock,0,0,0,0,0,0,NA,175,NA,3,"grammy: 0
+vma: 0
+ema: 0
+mittelwert: 0 ","0,07",0,"0,59","16,5"
+licr,2 Live Crew,492371,2,USA,1,Hiphop,0,0,0,0,0,0,26,22,3,1,"grammy: 0
+vma: 0
+ema: 0
+mittelwert: 0 ","0,82","0,75","0,7","56,75"
+juwr,Juice WRLD,29638237,2,USA,2,Hiphop,0,0,0,3,0,1,2,1,4,1,"grammy: 0
+vma: 0,29
+ema: 0,17
+mittelwert: 0,15",1,1,"0,92","76,75"
+ugod,U-God (Wu-Tang Clan),49013,1,USA,2,Hiphop,0,0,0,0,0,0,NA,58,1,2,"grammy: 0
+vma: 0
+ema: 0
+mittelwert: 0 ","0,36","0,25","0,58","29,75"
+leca,Lewis Capaldi,25500009,1,UK,2,Pop,0,2,0,1,0,1,1,14,4,1,"grammy: 0,22
+vma: 0,14
+ema: 0,17
+mittelwert: 0,18","0,97",1,"0,91","76,5"
+kauc,Kali Uchis,34204281,1,USA,2,Latin,1,4,0,2,0,0,22,2,3,1,"grammy: 0,37
+vma: 0,23
+ema: 0
+mittelwert: 0,2","0,89","0,75","0,93","69,25"
+rior,Rita Ora,10974824,1,Kosovo,2,Pop,0,0,1,2,2,11,3,79,3,1,"grammy: 0
+vma: 0,29
+ema: 0,66
+mittelwert: 0,32","0,8","0,75","0,87","68,5"
+jegl,Jess Glynne,27865814,1,UK,2,Pop,1,1,0,0,0,4,10,25,3,1,"grammy: 0,22
+vma: 0
+ema: 0,41
+mittelwert: 0,21","0,9","0,75","0,92","69,5"
+jame,James,2270690,1,UK,1,Pop,0,0,0,0,0,0,61,72,1,1,"grammy: 0
+vma: 0
+ema: 0
+mittelwert: 0 ","0,52","0,25","0,78","38,75"
+neat,Ned's Atomic Dustbin,46332,2,UK,1,Rock,0,0,0,0,0,0,NA,91,NA,1,"grammy: 0
+vma: 0
+ema: 0
+mittelwert: 0 ","0,28",0,"0,57","21,25"
+pjha, PJ Harvey,1423296,1,UK,1,Rock,0,8,0,1,0,1,NA,11,1,2,"grammy: 0,45
+vma: 0,14
+ema: 0,17
+mittelwert: 0,25 ","0,48","0,25","0,76","43,5"
+rem,R.E.M,23603266,2,USA,1,Rock,3,13,6,18,0,3,4,1,3,1,"grammy: 0,58
+vma: 0,67
+ema: 0,35
+mittelwert: 0,53 ","0,99","0,75","0,91","79,5"
+gwst,Gwen Stefani,26355886,1,USA,2,Pop,3,18,0,4,1,0,1,1,3,3,"grammy: 0,63
+vma: 0,33
+ema: 0,17
+mittelwert: 0,38 ",1,"0,75","0,91",76
+rafl,Rascal Flatts,11628211,1,USA,1,Country,0,4,0,0,0,0,6,1,3,1,"grammy: 0,33
+vma: 0
+ema: 0
+mittelwert: 0,11 ","0,98","0,75","0,87","67,75"
+gest,George Strait,9889321,1,USA,2,Country,1,17,0,0,0,0,23,1,3,1,"grammy: 0,6
+vma: 0
+ema: 0
+mittelwert: 0,2","0,89","0,75","0,86","67,5"
+brpa,Brad Paisley,5669517,1,USA,2,Country,3,18,0,1,0,0,17,2,3,1,"grammy: 0,63
+vma: 0,14
+ema: 0
+mittelwert: 0,26 ","0,92","0,75","0,83",69
+timc,Tim McGraw,10133954,1,USA,2,Country,3,20,0,0,0,0,3,1,3,1,"grammy: 0,65
+vma: 0
+ema: 0
+mittelwert: 0,22 ","0,99","0,75","0,86","70,5"
+keur,Keith Urban,6754032,1,Australien,2,Country,4,19,3,8,0,0,16,1,3,1,"grammy: 0,65
+vma: 0,51
+ema: 0
+mittelwert: 0,39 ","0,93","0,75","0,84","72,75"
+neki,New Kids on the Block,1599671,1,USA,1,Pop,0,1,0,1,0,0,1,1,3,1,"grammy: 0,14
+vma: 0,14
+ema: 0
+mittelwert: 0,09 ",1,"0,75","0,76",65
+thpu,The Pussycat Dolls,17038203,1,USA,1,Pop,0,1,2,3,0,0,2,4,3,1,"grammy: 0,14
+vma: 0,37
+ema: 0
+mittelwert: 0,17 ","0,99","0,75","0,89",70
+tath,Take That,6703836,1,UK,1,Pop,0,0,1,1,2,2,7,69,3,1,"grammy: 0
+vma: 0,23
+ema: 0,41
+mittelwert: 0,21","0,8","0,75","0,84",65
+muse,Muse,21012499,1,UK,1,Rock,2,5,1,3,7,18,37,1,3,1,"grammy: 0,42
+vma: 0,33
+ema: 0,82
+mittelwert: 0,52 ","0,82","0,75","0,9","74,75"
+nodo,No Doubt,16256696,1,USA,1,Rock,2,9,5,7,0,5,3,1,4,1,"grammy: 0,51
+vma: 0,53
+ema: 0,45
+mittelwert: 0,5","0,99",1,"0,89","84,5"
+snpa,Snow Patrol,13772091,1,UK,1,Rock,0,1,0,0,0,1,5,5,3,1,"grammy: 0,14
+vma: 0
+ema: 0,17
+mittelwert: 0,10 ","0,97","0,75","0,88","67,5"
+grar,Groove Armada,3246763,1,UK,1,Sonstiges,0,3,0,0,0,2,NA,NA,NA,1,"grammy: 0,28
+vma: 0
+ema: 0,28
+mittelwert: 0,19 ",0,0,"0,8","24,75"
+fait,Faithless,11938861,1,UK,1,Sonstiges,0,0,0,0,0,0,62,NA,NA,1,"grammy: 0
+vma: 0
+ema: 0
+mittelwert: 0 ","0,2",0,"0,87","26,75"
+joma,John Mayer,15762925,1,USA,2,Rock,7,19,1,3,0,0,12,1,3,1,"grammy: 0,67
+vma: 0,33
+ema: 0
+mittelwert: 0,33 ","0,95","0,75","0,89",73
+shcr,Sheryl Crow,8661394,1,USA,2,Rock,9,32,0,2,0,2,2,2,3,1,"grammy: 0,76
+vma: 0,23
+ema: 0,28
+mittelwert: 0,42 ","0,99","0,75","0,85","75,25"
+lekr,Lenny Kravitz,19355629,1,USA,2,Rock,4,9,2,8,0,4,2,2,3,1,"grammy: 0,54
+vma: 0,5
+ema: 0,41
+mittelwert: 0,48","0,99","0,75","0,9",78
+thpo,The Police,40355624,2,UK,1,Rock,6,8,0,4,0,0,1,1,3,1,"grammy: 0,55
+vma: 0,33
+ema: 0
+mittelwert: 0,29 ",1,"0,75","0,94","74,5"
+ofar,O.A.R. (Of A Revolution),1272983,1,USA,1,Rock,0,0,0,0,0,0,36,12,2,1,"grammy: 0
+vma: 0
+ema: 0
+mittelwert: 0 ","0,8","0,5","0,75","51,25"
+matw,Matchbox Twenty,9316795,1,USA,1,Rock,0,4,0,2,0,0,1,1,4,1,"grammy: 0,33
+vma: 0,23
+ema: 0
+mittelwert: 0,19 ",1,1,"0,86","76,25"
+mibr,Michelle Branch,2831151,1,USA,2,Rock,1,4,1,3,0,0,5,2,3,1,"grammy: 0,37
+vma: 0,33
+ema: 0
+mittelwert: 0,23 ","0,98","0,75","0,79","68,75"
+vaca,Vanessa Carlton,11209457,1,USA,2,Pop,0,3,0,0,0,0,5,5,2,1,"grammy: 0,28
+vma: 0
+ema: 0
+mittelwert: 0,09 ","0,97","0,5","0,87","60,75"
+flth,Florence + the Machine,25981842,1,UK,1,Pop,0,7,1,7,0,4,8,1,3,1,"grammy: 0,42
+vma: 0,46
+ema: 0,41
+mittelwert: 0,43 ","0,97","0,75","0,91","76,5"
+utwo,U2,23689131,1,Irland,1,Rock,22,46,6,40,7,23,1,1,4,1,"grammy: 0,86
+vma: 0,80
+ema: 0,86
+mittelwert: 0,84 ",1,1,"0,91","93,75"
+trsi,Troye Sivan,19302095,1,Australien,2,Pop,0,3,0,3,1,1,23,4,3,1,"grammy: 0,28
+vma: 0,29
+ema: 0,28
+mittelwert: 0,28 ","0,88","0,75","0,9","70,25"
+mami,Mac Miller,43630240,2,USA,2,Hiphop,0,1,0,1,0,2,9,1,3,1,"grammy: 0,14
+vma: 0,14
+ema: 0,28
+mittelwert: 0,19","0,96","0,75","0,94",71
+lidr,Little Dragon,1273363,1,Schweden,1,Pop,0,1,0,0,0,0,NA,24,NA,1,"grammy: 0,14
+vma: 0
+ema: 0
+mittelwert: 0,05","0,44",0,"0,75",31
+jhai,Jhene Aiko,14594187,1,USA,2,Hiphop,0,7,0,0,0,0,13,1,3,1,"grammy: 0,42
+vma: 0
+ema: 0
+mittelwert: 0,14","0,94",0.75,"0,88","67,75"
+jesj,Jessie J,21159350,1,UK,2,Pop,0,1,0,1,0,1,3,10,4,1,"grammy: 0,14
+vma: 0,14
+ema: 0,17
+mittelwert: 0,15","0,97",1,"0,9","75,5"
+chag,Christina Aguilera,33245694,1,USA,2,Pop,5,21,3,20,2,10,1,1,4,1,"grammy: 0,67
+vma: 0,66
+ema: 0,65
+mittelwert: 0,66",1,1,"0,93","89,75"
+chlo,Cher Lloyd,1987340,1,UK,2,Pop,0,0,0,1,0,0,12,9,2,1,"grammy: 0
+vma: 0,14
+ema: 0
+mittelwert: 0,05","0,93","0,5","0,78","56,5"
+clba,Clean Bandit,35225156,1,UK,1,Pop,1,1,0,1,0,2,9,141,3,1,"grammy: 0,22
+vma: 0,14
+ema: 0,28
+mittelwert: 0,21","0,61","0,75","0,93","62,5"
+tamc,Tate McRae,41702225,1,Kanada,2,Pop,0,1,3,9,0,0,1,1,3,1,"grammy: 0,14
+vma: 0,53
+ema: 0
+mittelwert: 0,22",1,"0,75","0,94","72,75"
+kygo,Kygo,28371172,1,Norwegen,2,Pop,0,0,0,1,0,2,10,11,3,1,"grammy: 0
+vma: 0,14
+ema: 0,28
+mittelwert: 0,14","0,92","0,75","0,92","68,5"
+fewa,Fetty Wap ,20503217,1,USA,2,Hiphop,0,2,1,3,0,0,2,1,4,1,"grammy: 0,22
+vma: 0,33
+ema: 0
+mittelwert: 0,18",1,1,"0,9",77
+thva,The Vamps,6285770,1,UK,1,Pop,0,0,0,0,0,0,NA,10,1,1,"grammy: 0
+vma: 0
+ema: 0
+mittelwert: 0","0,48","0,25","0,84","39,25"
+yoam,You Am I,91451,1,Australien,1,Rock,0,0,0,0,0,0,NA,NA,NA,1,"grammy: 0
+vma: 0
+ema: 0
+mittelwert: 0",0,0,"0,61","15,25"
+thbl,The Black Keys,8955539,1,USA,1,Rock,5,15,0,3,0,1,64,1,3,1,"grammy: 0,62
+vma: 0,29
+ema: 0,17
+mittelwert: 0,36","0,69","0,75","0,86","66,5"
+yeas,Yeasayer,228885,2,USA,1,Rock,0,0,0,0,0,0,NA,44,NA,1,"grammy: 0
+vma: 0
+ema: 0
+mittelwert: 0","0,4",0,"0,66","26,25"
+mgmt,MGMT,21835203,1,USA,1,Pop,0,2,0,1,0,0,59,2,3,1,"grammy: 0,22
+vma: 0,14
+ema: 0
+mittelwert: 0,12","0,71","0,75","0,9",62
+juij,Juicy J,8915082,1,USA,2,Hiphop,0,1,0,1,0,0,1,4,4,1,"grammy: 0,14
+vma: 0,14
+ema: 0
+mittelwert: 0,09 ","0,99",1,"0,86","73,5"
+chgi,The Cheetah Girls,635451,2,USA,1,Pop,0,0,0,0,0,0,53,13,3,1,"grammy: 0
+vma: 0
+ema: 0
+mittelwert: 0","0,71","0,75","0,72","54,5"
+dase,Daniel Seavey,1760195,1,USA,2,Rock,0,0,0,0,0,0,NA,NA,NA,1,"grammy: 0
+vma: 0
+ema: 0
+mittelwert: 0",0,0,"0,77","19,25"
+neba,Nessa Barrett,6807068,1,USA,2,Pop,0,0,0,1,0,0,88,80,1,1,"grammy: 0
+vma: 0,14
+ema: 0
+mittelwert: 0,05","0,37","0,25","0,84","37,75"
+sxte,SX-10,2586,1,USA,1,Rock,0,0,0,0,0,0,NA,NA,NA,1,"grammy: 0
+vma: 0
+ema: 0
+mittelwert: 0",0,0,"0,42","10,5"
+syof,System of a Down,26176073,1,USA,1,Sonstiges,1,4,0,1,0,1,27,1,3,1,"grammy: 0,37
+vma: 0,14
+ema: 0,17
+mittelwert: 0,23","0,87","0,75","0,91",69
+auma,Austin Mahone,3502172,1,USA,2,Pop,0,0,1,2,0,0,49,5,2,1,"grammy: 0
+vma: 0,29
+ema: 0
+mittelwert: 0,1","0,75","0,5","0,81",54
+jape,Jack Penate ,72671,1,UK,2,Rock,0,0,0,0,0,0,NA,NA,NA,1,"grammy: 0
+vma: 0
+ema: 0
+mittelwert: 0",0,0,"0,6",15
+lord,Lorde,26767744,1,Neuseeland,2,Pop,2,5,1,6,0,1,1,1,4,1,"grammy: 0,42
+vma: 0,43
+ema: 0,17
+mittelwert: 0,34",1,1,"0,92","81,5"
+thlo,Theophilus London,1095771,1,USA,2,Hiphop,0,1,0,1,0,0,15,167,NA,1,"grammy: 0,14
+vma: 0,14
+ema: 0
+mittelwert: 0,09 ","0,52",0,"0,74","33,75"
+lizz,Lizzo,10470164,1,USA,2,Pop,4,13,1,10,0,4,1,2,4,1,"grammy: 0,59
+vma: 0,51
+ema: 0,41
+mittelwert: 0,5",1,1,"0,86",84
+thko,The Kooks,6429854,1,UK,1,Rock,0,0,0,0,1,1,NA,41,3,1,"grammy: 0
+vma: 0
+ema: 0,28
+mittelwert: 0,09","0,4","0,75","0,84",52
+delo,Demi Lovato ,37793814,1,USA,2,Pop,0,2,1,12,0,1,6,1,3,1,"grammy: 0,22
+vma: 0,55
+ema: 0,17
+mittelwert: 0,31","0,98","0,75","0,93","74,25"
+thjo,The Jonas Brothers,18265963,1,USA,1,Pop,0,2,1,13,0,2,1,1,3,1,"grammy: 0,22
+vma: 0,56
+ema: 0,28
+mittelwert: 0,35",1,"0,75","0,89","74,75"
+inte,Interpol,2943491,1,USA,1,Rock,0,0,0,1,0,0,NA,38,1,1,"grammy: 0
+vma: 0,14
+ema: 0
+mittelwert: 0,05","0,41","0,25","0,8","37,75"
+awol,AWOLNATION,3760541,1,USA,1,Rock,0,0,0,1,0,0,17,17,4,1,"grammy: 0
+vma: 0,14
+ema: 0
+mittelwert: 0,05","0,88",1,"0,81","68,5"
+thpa,The Parlotones ,61544,1,Südafrika,1,Rock,0,0,0,0,0,0,NA,NA,NA,1,"grammy: 0
+vma: 0
+ema: 0
+mittelwert: 0",0,0,"0,59","14,75"
+gltr,Gloria Trevi,8680615,1,Mexico,2,Latin,0,3,0,0,0,0,NA,71,2,1,"grammy: 0,28
+vma: 0
+ema: 0
+mittelwert: 0,09 ","0,33","0,5","0,85","44,25"
+lufo,Luis Fonsi,25180553,1,Puerto Rico,2,Latin,0,6,0,2,0,1,1,15,4,1,"grammy: 0,4
+vma: 0,23
+ema: 0,17
+mittelwert: 0,27","0,97",1,"0,91","78,75"
+jora,Jordan Rakei,1961858,1,Neuseeland,2,Sonstiges,0,0,0,0,0,0,NA,NA,NA,1,"grammy: 0
+vma: 0
+ema: 0
+mittelwert: 0",0,0,"0,78","19,5"
+safe,Sam Fender,18620688,1,UK,2,Rock,0,0,0,0,0,0,45,1,1,1,"grammy: 0
+vma: 0
+ema: 0
+mittelwert: 0","0,78","0,25","0,9","48,25"
+moth,Mott the Hoople,446917,2,UK,1,Rock,0,0,0,0,0,0,37,23,NA,1,"grammy: 0
+vma: 0
+ema: 0
+mittelwert: 0","0,77",0,"0,7","36,75"
+crst,"Crosby, Stills & Nash",4211768,2,USA,1,Rock,0,2,0,0,0,0,21,1,3,1,"grammy: 0,22
+vma: 0
+ema: 0
+mittelwert: 0,07","0,9","0,75","0,82","63,5"
+sndo,Snoop Dogg,24937483,1,USA,2,Hiphop,0,16,1,9,0,1,1,1,3,1,"grammy: 0,58
+vma: 0,5
+ema: 0,17
+mittelwert: 0,42",1,"0,75","0,91",77
+skri,Skrillex,21361404,1,USA,2,Sonstiges,9,20,0,3,1,2,8,4,3,1,"grammy: 0,69
+vma: 0,29
+ema: 0,35
+mittelwert: 0,44","0,96","0,75","0,9","76,25"
+zabr,Zac Brown Band,11981767,1,USA,1,Country,3,8,0,0,0,0,18,1,3,1,"grammy: 0,51
+vma: 0
+ema: 0
+mittelwert: 0,17","0,92","0,75","0,87","67,75"
+bojo,Bon Jovi,36619779,1,USA,1,Rock,1,9,2,4,1,7,1,1,4,1,"grammy: 0,49
+vma: 0,4
+ema: 0,55
+mittelwert: 0,48",1,1,"0,93","85,25"
+nsyn,NSYNC,17640938,1,USA,1,Pop,0,8,6,16,0,2,1,1,4,1,"grammy: 0,45
+vma: 0,65
+ema: 0,28
+mittelwert: 0,46",1,1,"0,89","83,75"
+metr,Meghan Trainor,20861329,1,USA,2,Pop,1,3,0,0,0,1,1,1,4,1,"grammy: 0,33
+vma: 0
+ema: 0,17
+mittelwert: 0,17",1,1,"0,9","76,75"
+jaja,Janet Jackson,8818844,1,USA,2,Pop,5,26,5,21,2,8,1,1,3,1,"grammy: 0,71
+vma: 0,68
+ema: 0,6
+mittelwert: 0,66",1,"0,75","0,86","81,75"
+majb,Mary J. Blige,18911051,1,USA,2,Hiphop,9,37,1,4,0,5,1,1,3,1,"grammy: 0,78
+vma: 0,37
+ema: 0,45
+mittelwert: 0,53",1,"0,75","0,9","79,5"
+xxxx,X,347648,1,USA,1,Rock,0,0,0,0,0,0,NA,76,3,1,"grammy: 0
+vma: 0
+ema: 0
+mittelwert: 0","0,31","0,75","0,68","43,5"
+rost,Rolling Stones,29136009,1,UK,1,Rock,4,13,1,4,0,1,1,1,4,1,"grammy: 0,59
+vma: 0,37
+ema: 0,17
+mittelwert: 0,38",1,1,"0,92","82,5"
+almo,Alanis Morissette,10397585,1,USA,2,Rock,7,14,3,10,1,4,4,1,4,1,"grammy: 0,63
+vma: 0,55
+ema: 0,45
+mittelwert: 0,54","0,99",1,"0,86","84,75"
