@@ -1,0 +1,2223 @@
+---
+title: "226305 Forschungsbericht Opener"
+author: 'Luisa Arnold, Amely Dubovoy, Charlotte Jung `\\`{=latex} Charlotte Kammerer, Maja Pieszkur und Jule Weinmann'
+date: "eingereicht am 07.12.2026"
+output:
+  pdf_document:
+    toc: yes
+    toc_depth: '3'
+  word_document:
+    toc: yes
+    toc_depth: '3'
+  html_document:
+    df_print: paged
+    toc: yes
+    toc_depth: 3
+    number_sections: yes
+subtitle: Netzwerk der Opening-Act-Verbindungen in der Musikbranche
+editor_options:
+  markdown:
+    wrap: 72
+---
+
+# Abstract
+
+Diese Netzwerkanalyse untersucht, inwieweit Künstler:innen mit Opening-Act-Verbindungen höhere Erfolgsindikatoren aufweisen, als Künstler:innen ohne diese Verbindungen. Es prüft zudem den Einfluss von Genre-Zugehörigkeit sowie die Häufigkeit von Opener-Auftritten. Auf Grundlage einer Analyse der Top 100 Spotify Künstler:innen (Sommer 2026) und deren Tournee-Opener wurde ein gerichtetes Beziehungsnetzwerk erhoben und über einen Erfolgsindex strukturiert. Durch die Netzwerkanalyse hat sich die Hypothese, dass Künstler:innen mit Opening-Act-Verbindungen höhere Erfolgsindikatoren aufweisen, als Künstler:innen ohne diese Verbindungen, bestätigt. Zudem wurde die Annahme, dass sich je nach Genre unterschiedliche Ausprägungen des Erfolgsphänomens aus der ersten Hypothese erkennen lassen, belegt. Nicht bestätigt wurden die Annahmen, dass der Erfolgsindex eines Künstlers/einer Künstlerin bei Opening-Act-Verbindungen zu mehreren unterschiedlichen Künstler:innen höher ausfällt, als bei Künstler:innen mit Opening Act-Verbindungen zu weniger Künstler:innen und dass Künstler:innen, die mehrmals als Opener für Künstler:innen auftreten, mehr Erfolg haben, als die, die weniger oft auftreten.
+
+Keywords: Opener - Headliner - Netzwerkanalyse - Künstler - Künstlerinnen - Musik-Tournee - Erfolgsmessung - Medienökosysteme
+
+# 1. Einleitung und Problemstellung
+
+Der Weg zum Erfolg in der Musikbranche wird durch viele Faktoren bestimmt, die teilweise nicht messbar sind, wie zum Beispiel das Beziehungsnetzwerk in einer Musikbranche. Für aufstrebende Musiker:innen stellt sich dabei die zentrale Frage, über welchen Weg sie Zugang zu einem großen, etablierten Publikum sowie zu einem relevanten Beziehungsnetz innerhalb dieser Musikbranche gewinnen können.
+Eine Schnittstelle im Live-Musikbereich bildet der Auftritt als Opening-Act im Rahmen der Tourneen etablierter Headliner. Als Opening-Act haben die Künstler:innen die Möglichkeit, vor einem Konzert des Headliners ihre Musik einem Publikum zu präsentieren. Außerdem haben sie die Möglichkeit, sich über bestehende Fangemeinden hinweg sichtbar zu machen und eine eigene Fangemeinde aufzubauen und sich im professionellen Tournee- und Medienökosystem zu positionieren. Ob und unter welchen Bedingungen diese strukturellen Verbindungen jedoch tatsächlich zu langfristigem und messbarem Erfolg führen, ist bislang kaum systematisch erforscht. Es bestehen lediglich Forschungen zu allgemeinen Kollaborations- und Ähnlichkeitsnetzwerken (vgl. Park et al., 2007; Kang et al., 2022) oder kurzfristigen Streaming-Effekten einzelner Tourneen (vgl. Apruzzese, 2024).
+Genau an dieser Forschungslücke setzt die Netzwerkanalyse an. Ziel der Untersuchung ist es, die Beziehungsstrukturen zwischen etablierten Headlinern und ihren Opening-Acts zu untersuchen und systematisch auf Zusammenhänge mit dem individuellen Karriereerfolg hin zu überprüfen. 
+Auf Grundlage der 100 beliebtesten Spotify-Künstler:innen (Stand Sommer 2026) und deren dokumentierten Tournee-Verbindungen wird ein gerichtetes Künstler:innen-Netzwerk erstellt und mithilfe eines Erfolgsindex ausgewertet. Im Mittelpunkt steht dabei die Frage, inwieweit sich Künstler:innen mit Opening-Act-Erfahrung von jenen ohne solche Verbindungen unterscheiden und welche Rolle dabei Faktoren wie Genre-Zugehörigkeit, die Anzahl unterschiedlicher Headliner sowie die Häufigkeit von Auftritten spielen.
+
+# 2. Forschungsfrage und Hypothesen
+
+Aus dieser Problemstellung leitet sich die zentrale Forschungsfrage ab: Wie unterscheiden sich Künstler:innen mit Opening-Act-Verbindung systematisch von Künstler:innen ohne diese Verbindungen?
+Zur strukturierten Beantwortung dieser zentralen Frage untersuchen wir zwei Teilfragen:
+1. Haben Opener-Verbindungen einen Einfluss auf die Karriere eines Künstlers/einer Künstlerin je nach Genre?
+2. Hat die Anzahl der Auftritte einer Opening-Act-Verbindung Einfluss auf die Karriere eines Künstlers/einer Künstlerin?
+Aufbauend auf dem aktuellen Forschungsstand (siehe Punkt 4) sowie den Erkenntnissen aus dem geführten Experteninterview (siehe Punkt 6) werden zur Überprüfung vier Arbeitshypothesen formuliert:
+H1: Künstler:innen, die als Opener aufgetreten sind, weisen einen höheren Erfolgsindex auf als Künstler:innen ohne diese Auftritte.
+H2: Je mehr unterschiedliche Headliner ein:e Künstler:in als Opener unterstützt hat, desto höher ist tendenziell sein:ihr Erfolgsindex.
+H3: Je nach Genre lassen sich unterschiedliche Ausprägungen des Phänomens der Hypothese 1 erkennen. 
+H4: Künstler:innen, die mehrmals als Opening Act für Künstler:innen auftreten, haben mehr Erfolg als die, die nur einmal auftreten.
+Durch die Kombination aus der Netzwerkanalyse der Top-100-Spotify-Künstler:innen, unserem Erfolgsindex und den musikwissenschaftlichen Einordnungen soll so überprüft werden, ob Auftritte als Opening-Act ausschlaggebend für die eigene Karriere sind.
+
+# 3. Forschungsstand und vergleichbare Studien
+
+Seit der 2000er Wende hat sich die Forschung im Bereich Musik immer stärker auf die Charaktereigenschaften und Beziehungen zwischen Künstler:innen, die später erfolgreich werden, fokussiert. Der Fokus dieser Thematik gibt einen besseren Einblick darüber, warum gewisse Kriterien und Verbindungen bestimmten Menschen ein Sprungbrett zum Erfolg verschaffen.
+Der Stand der Wissenschaft hat sich bislang, vor allem seit dem Jahr 2020, verstärkt mit Voraussetzungen für Erfolg und der Relevanz von Konzerten beschäftigt. Ein eher schmales Feld an Forschung zeigt sich allerdings im Bereich der Konzerte bei der Thematik der Voracts, auch Opener genannt. Die Bedeutung des Eröffnens eines Konzertes für einen größeren Künstler oder eine größere Künstlerin ist im Großteil unerforscht. Das verstärkt unser Interesse an der Thematik und begründet ebenfalls die Relevanz unserer Forschung.
+Einer der wenigen Forschungsberichte, die sich mit dem Thema Opener befasst, stammt von Jeff Apruzzese und widmet sich den Auswirkungen auf das Wachstum der Hörer:innenschaft und Streaming-Kennzahlen von kleinen Künstler:innen, die Konzerte etablierter Musiker:innen eröffnen. In seiner Publikation des Jahres 2024 kommt er zu dem Schluss, dass das Opener-sein für große Künstler:innen zwar von Vorteil sein kann, allerdings handelt es sich laut Apruzzese dabei nicht um eine transformative Strategie, die allein den Verlauf der Karriere der jeweiligen Künstler:innen bestimmen könnte (Apruzzese, 2024, S. 11). Die Studie stützt sich auf Daten von Pollstar, Songkick und Chartmetric, um die monatlichen Hörer:innenzahlen vor und nach Tourneen zu analysieren, wobei die Streaming-Kennzahlen von 57 Vorgruppen verfolgt wurden. Sie zeigt, dass Künstler:innen nach dem Spielen als Opener oft steigende Hörer:innenzahlen aufweisen. “Dieser Anstieg führt jedoch nicht zwangsläufig zu einer langfristigen Fangewinnung, wie der anschließende Rückgang der Streaming-Aktivitäten nach der Tour zeigt” (Apruzzese, 2024, S. 11).
+Etwas besser erforscht im Bereich Musik sind die Thematiken der Vorhersage von Erfolg und der Netzwerke zwischen Musiker:innen.
+Das Erkennen von Charakteristika, welche Künstler:innen und ihr kreatives Potenzial von Nicht-Künstler:innen abheben, untersuchten Mathias Benedek, Gülcihan Yaren Calisgan und Janika Saretzki 2024. Sie untersuchten Persönlichkeitsvariablen von Musiker:innen und Schauspieler:innen und glichen diese mit einer Kontrollgruppe von Nicht-Künstler:innen ab (Benedek et al., 2024, S. 2). Die Ergebnisse der Forschung zeigen, dass Profikünstler:innen wesentlich aufgeschlossener gegenüber neuen Erfahrungen sind als die Kontrollgruppe. Zudem zeigten sie eine höhere Fähigkeit für divergentes Denken auf, sowohl hinsichtlich der Generierung als auch der kreativen Ideen. Sie zeichneten sich außerdem durch eine höhere kreative Persönlichkeitsidentität sowie eine höhere kreative Selbstwirksamkeit aus als die Kontrollgruppe (Benedek et al., 2024, S. 4–5).
+Inwon Kang, Michael Mandulak und Boleslaw K. Szymanski untersuchen mit ihrer wissenschaftlichen Arbeit “Analyzing and predicting success of professional musicians“ aus dem Jahr 2022 Netzwerke von Genre und Kollaborationen zwischen Künstler:innen. Hierzu werteten sie Open-Source-Daten aus, mit dem Ziel, “Zusammenhänge zwischen verschiedenen Merkmalen der einzelnen professionellen Musiker, ihrer aktuellen Karrierestufe und dem Grad ihres Erfolgs in der Musikbranche zu ermitteln" (Kang et al., 2022, S. 1). Sie stellten unter anderem fest, dass XG-Boost-Modelle deutlich bessere Ergebnisse lieferten als andere lineare Modelle und dass sie Einblicke in die Gründe für den Erfolg von Musiker:innen bieten können. Es ließ sich eine hohe Korrelation zwischen der Beliebtheit und der bisherigen Zusammenarbeit erkennen. Ein weiterer interessanter Befund der Forschung war die hohe Zusammenarbeit von Musiker:innen im Genre der klassischen Musik, die im Vergleich zu anderen Musiker:innen sehr viel höher ist, da ihre Musik gesampelt wird (Kang et al., 2022, S. 11).
+Frühere Forschungen zu Netzwerken zwischen Musiker:innen stammen von Juyong Park, Oscar Celma, Markus Koppenberger, Pedro Cano und Javier M. Buldú aus dem Jahr 2007. In ihrem Forschungsbericht “The social network of contemporary popular musicians” analysierten die Forscher zwei Datensätze zu sozialen Netzwerken zeitgenössischer Musiker, die auf der Grundlage von allmusic.com (AMG), einer Datenbank mit Informationen zu Musik und Künstler:innen, erstellt wurden. Sie erstellten zudem zwei Netzwerke, ein Kooperationsnetzwerk, in dem zwei Musiker:innen miteinander verbunden sind, wenn sie gemeinsam an einem Album mitgewirkt oder dieses produziert haben, und ein Ähnlichkeitsnetzwerk, in dem sie miteinander verbunden sind, wenn sie laut Musikexpert:innen musikalisch ähnlich sind (Park et al., 2007, S. 1). Sie stellten fest, dass Künstler:innen mit besseren Verbindungen größere Cluster bilden als jene mit weniger Verbindungen. Zudem ist laut dem Bericht Zusammenarbeit kein Mechanismus für die Ausbreitung von Ähnlichkeiten. Umgekehrt ist das Spielen ähnlicher Musik kein Faktor, um Zusammenarbeit vorherzusagen, sodass Künstler:innen verschiedener Genres häufig zusammenarbeiten. Der Unterschied zwischen den Ähnlichkeits- und Kooperationsnetzwerken schließt die Möglichkeit aus, Kooperationsdaten zu nutzen, um auf musikalische Ähnlichkeiten zu schließen (Park et al., 2007, S. 7).
+Wichtig für unsere Forschung ist ebenfalls die Arbeit “The European Music Ecosystem” von Frank Kimenai und Carsten Winter aus dem Jahre 2024. Sie entwickeln einen Rahmen, um den europäischen Musiksektor als Ökosystem zu beschreiben (Kimenai & Winter, 2024, S. 2). Hierfür erklären sie die Geschichte des Sektors, stützen sich auf Literatur zu System- und Ökosystemtheorien und vergleichen zentrale Akteur:innen in Europa und den USA. Das europäische Musikökosystem definieren sie als Netzwerk aus Akteur:innen des Musiksektors, ihrer Umwelt sowie ihrer Abhängigkeiten und Interaktionen bei Produktion, Distribution und Konsum von Musik (Kimenai & Winter, 2024, S. 16). Sie stellen fest, dass Digitalisierung und Globalisierung die linearen Wertschöpfungsketten der Bereiche Live, Recording und Musikrechte aufgebrochen und in komplexe Wertschöpfungsnetzwerke verändert haben (Kimenai & Winter, 2024, S. 9–10). Zugleich stehen geschlossene, von großen Plattformen und Konzernen dominierte Strukturen neuen, offenen und kooperativ organisierten Netzwerken gegenüber (Kimenai & Winter, 2024, S. 13). Als Herausforderung nennen sie, dass der Begriff des Ökosystems uneinheitlich verwendet wird und unscharf bleibt (Kimenai & Winter, 2024, S. 15).
+
+# 4. Expert:inneninterview
+
+Damit wir unsere Daten richtig interpretieren und einordnen können, kamen wir mit einer Spezialistin ins Gespräch. Die Expertin haben wir danach ausgewählt, inwieweit sie sowohl aktuelle Entwicklungen der Musikökosysteme als auch den Begriff des “Erfolgs in der Musikbranche” reflektieren und kritisch hinterfragen. Auf Basis ihrer Einschätzungen und unserer eigenen Gewichtung entwickelten wir daraus den Erfolgsbegriff für unsere Untersuchung.
+Univ.-Prof. Dr. phil. Barbara Hornberger ist Spezialistin für transdisziplinäre Forschung zu Populärer Musik, der Kulturgeschichte Populärer Musik, der Inszenierungen Populärer Musik, der Didaktik des Populären und der Populären Musik im postdigitalen Zeitalter. In einem sehr aufschlussreichen Interview wies sie uns in Richtung Carsten Winters Forschung auf dem Gebiet der Musikökosysteme, welche für unser Thema große Relevanz haben. Im Gespräch machte sie deutlich, dass Erfolg in der Musikbranche die Ausnahme ist und die meisten Künstler:innen Verluste machen. Erfolg, so Hornberger, lässt sich nicht einheitlich definieren, es muss eine eigene Definition gefunden und anhand dieser Definition gearbeitet werden. Erfolg lässt sich dennoch in ihren Augen auf zwei Kategorien aufteilen, diese können, müssen aber nicht miteinander verbunden sein. Es handelt sich dabei einmal um ökonomischen Erfolg, der sich mit Chartplatzierungen, Umsätzen, Streams und Zahlen messen lässt. Andererseits gibt es den ästhetischen Erfolg. Diese Künstler:innen haben einen Einfluss auf die Musikszene und prägen die Musik nachhaltig, indem sie andere Bands beeinflussen. Dieser künstlerische Erfolg kann mit ökonomischem Erfolg gekoppelt sein, wie beispielsweise bei den Beatles. Künstler:innen können aber auch nur einen davon haben.
+Zuletzt machte uns Frau Hornberger darauf aufmerksam, dass das Spielen als Opener womöglich kurzzeitig die Bekanntheit eines Künstlers beeinflussen kann, dieser punktuelle Erfolg jedoch nicht von allein erhalten bleibt und nicht automatisch eine wachsende Bekanntheit garantiert. Maßgeblich sind dabei nicht nur Genre und Mainact, sondern unter anderem die Art der Tour und die Anzahl der Stopps. Für Hornberger sind auch Festivals ein großes Sprungbrett für angehende Künstler:innen.
+
+# 5. Datenerhebung: Zugang, Bereinigung und Codebuch
+
+## 5.1 Zugang
+
+Als Ausgangsbasis für unsere Liste der weltweit erfolgreichsten Künstler:innen dienten die 100 beliebtesten Künstler:innen auf Spotifys (Sommer 2026). Dabei berücksichtigten wir die Künstler:innen mit den meisten monatlichen Hörer:innen, der höchsten Platzierung, sowie dem höchsten jemals erreichten Hörer:innen-Wert. Diese Auswahl bildete die Grundlage für unsere weiterführende Recherche. Um die Beziehungsstrukturen zwischen den Künstler:innen im Netzwerk nachvollziehen zu können, haben wir die Ausgangsliste um ihre jeweiligen Opening-Acts ergänzt. Dies ermöglichte weiterführende Erkenntnisse über bestehende Verbindungen innerhalb der Branche.
+Als Hauptquelle dienten für uns die Wikipedia-Seiten für die einzelnen Touren der Künstler:innen im Zeitraum von Juli 2026 bis November 2026. Die Wikipedia-Artikel liefern in tabellarischer Form Angaben zu Tourstopps, Tourdauer sowie den Vorgruppen der jeweiligen Künstler:innen. Sie enthielten außerdem Informationen über das Genre der Künstler:innen, die Grammy-, VMA-, EMA-Nominierungen und Gewinne und die Billboard Platzierungen der einzelnen Künstler:innen, die wir später für die Berechnung des Erfolgsindex brauchten (siehe Quellenverzeichnis). Da diese Einträge die umfangreichsten und detailliertesten Datensätze boten, fiel unsere Wahl auf diese Quelle. Außerdem nutzten wir zusätzlich neben Wikipedia einzelne Fandom-Websites für sehr bekannte Künstler:innen wie zum Beispiel Taylor Swift (vgl. Taylor Swift Wiki).
+Aufgrund der großen Datenmenge und weiterer Erfolgsfaktoren, die wir nach und nach erweitert haben, haben wir die Datenerhebung auf die Mitglieder Charlotte Jung, Maja Pieszkur, Jule Weinmann und Amely Dubovoy aufgeteilt. Luisa Arnold und Charlotte Kammerer kümmerten sich um das Einpflegen der Datensätze in R-Studio. Zur Sicherung der Daten nutzten wir Google Sheets, um diese dann geeignet in ein csv-Format umwandeln zu können. Alle weiteren Daten, wie Quellen, Experteninterviews und Organisation befinden sich in einem Google Drive Ordner, auf den alle Mitglieder Zugriff hatten.
+In unserer Google Sheets Tabelle gab es folgende Spalten im Reiter der Edgelist (https://github.com/Luluhackt/Opener_SNA/blob/main/edgelist_opener.csv): from, to, relationship, tour und stops. 
+In der Nodelist waren es id, name, listeners, alive, nationality, band, genre, grammy wins, grammy nominations, vma wins, vma nominations, ema wins, ema nominations, billboard hot 100 peak, billboard 200 peak, höchste riaa-Zertifizierung, Headliner und Erfolgsindex.
+Der vollständig bereinigte Datensatz ist unter Github (https://github.com/Luluhackt/Opener_SNA/blob/main/nodelist_opener.csv) verfügbar.
+
+## 5.2 Bereinigung des Datensatzes
+
+Um fehlerhafte oder inkonsistente Einträge in den erhobenen Rohdaten zu identifizieren und zu korrigieren, wurde mit umfangreichen Faktenchecks gearbeitet. Ziel dieses Arbeitsschritts war es, die Daten inhaltlich in einen einheitlichen Zustand zu überführen, sodass nachfolgende statistische Berechnungen und Netzwerkanalysen nicht durch eventuelle Mängel verfälscht werden.
+Im Rahmen der vorliegenden Forschung umfasste die Datenbereinigung mehrere Schritte. Zunächst wurde jegliche Datenerhebung von einer anderen Person aus dem Team überprüft und gegebenenfalls ergänzt. Datentypen und Schreibweisen wurden vereinheitlicht, indem etwa Dezimaltrennzeichen in numerische Formate überführt, Künstlernamen entfernt und umsortiert (bspw. war Gwen Stefani fälschlicherweise als Former Bandmember bei Black Eyed Peas statt No Doubt zugeordnet) sowie Übertragungsfehler, wie fehlerhafte Zwischenwerte bei der Berechnung des Erfolgsindex, verrutschte Tabellenzeilen sowie einfache Tippfehler (One Republci statt One Republic) korrigiert wurden. Zudem wurden fehlende Werte gemäß den im Codebuch festgelegten Regeln einheitlich behandelt und kategoriale Merkmale wie Herkunftsbezeichnungen (bspw. UK statt England oder Schottland) standardisiert. Um diese Fehler in der Nodelist zu identifizieren, wurde mit künstlicher Intelligenz gearbeitet. Zur Bereinigung irrelevanter Inhalte wurden für die Forschungsfrage nicht relevante Beziehungsarten wie Management aus dem Netzwerk herausgefiltert sowie andererseits relevante Daten wie Genre und die Daten, welche die Grundlage zur Berechnung des Erfolgsindex bilden, nachträglich ergänzt. 
+
+## 5.3 Codebuch
+
+Das Codebuch (https://github.com/Luluhackt/Opener_SNA/blob/main/Codebook_Opener.md) beschreibt die Variablen, Relationen und Gewichte des Netzwerks und ist ebenfalls auf Github hinterlegt.
+Informationen über die Künstler:innen: name (aktueller Künstler:innenname), nationality (Herkunftsland der Künstler:in/der Band), alive (1 = lebend, 2 = verstorben oder Band nicht mehr existierend) sowie band (1 = Band, 2 = Solokünstler:in).
+Genre (genre): Musikalische Zuordnung (1 = Pop, 2 = Hip-Hop, 3 = Rock, 4 = Country, 5 = Latin, 6 = Sonstiges).
+Rolle im Netzwerk (Headliner): Status der Künstler:innen (1 = reiner Headliner, 2 = reiner Opener, 3 = beides).
+Erfolgsindikatoren: Neben den monatlichen Spotify-Hörer:innen (listeners) fließen die Anzahl gewonnener und nominierter Musikpreise (Grammys, VMAs, EMAs), die höchsten Chartplatzierungen (Billboard Hot 100, Billboard 200) sowie die höchste RIAA-Zertifizierung in die Berechnung des Erfolgsindex ein.
+
+## 5.4 Erfolgsindex
+
+Bevor die Hypothesen überprüft werden können, muss ein einheitliches Maß für den Erfolg gefunden werden. Zu diesem Zweck haben wir einen Erfolgsindex berechnet, der sich aus allen erhobenen Erfolgskategorien zusammensetzt. Dafür wird zunächst der Logarithmus von Grammy Nominierungen und Siegen plus eins durch den Logarithmus von der höchsten Anzahl von Nominierungen und Siegen bei den Grammys (134 von Beyoncé) plus eins geteilt. Die höchste Anzahl in der Kategorie wird verwendet, um den Erfolg ins Verhältnis zu der möglichen Leistung zu setzen. Der Logarithmus wird verwendet, da er große Zahlen stark staucht und kleine kaum. Würde man linear rechnen, würde beispielsweise ein Künstler mit 5 Punkten einen Wert von 0,04 erhalten, also fast nichts. Dabei macht es in der Musikbranche einen erheblichen Unterschied ob man keinen oder 5 Nominierungen/Gewinne bei einem Award erreicht. Mit unserer Rechnung würde der Künstler einen Wert von 0,37 erreichen, was dem tatsächlichen Erfolg eher entspricht. Der Wert der Awards wird plus eins gerechnet, da der Logarithmus von null nicht definiert ist und der Logarithmus von eins null ergibt. In den nächsten Schritten wird die gleiche Rechnung mit jeweils den VMAs und EMAs durchgeführt. Dann werden alle drei Werte addiert und durch drei geteilt, um einen Durchschnitt für die Kategorie Awards zu erhalten. Als nächstes wird 101 minus den Wert der höchsten Platzierung in den Billboard Hot 100 gerechnet und dann durch 100 geteilt. Somit erhält Platz eins ein Ergebnis von 1,00 und Platz 100 0,01. Wenn ein:e Künstler:in nie in dieser Liste war, beträgt der Wert null. Für die Billboard 200 wird 201 minus die höchste Platzierung gerechnet und dann durch 200 dividiert. Die beiden Werte werden addiert und dann durch zwei geteilt, um so den Durchschnitt für die Kategorie Charts zu erhalten. Für die Kategorie RIAA wird der Wert für die RIAA-Zertifizierung durch vier geteilt. Damit erhält ein:e Musiker:in mit dem höchsten Status (Diamant) den Wert eins und mit dem niedrigsten Status (Gold) den Wert 0,25. Dann wird der Logarithmus der monatlichen Hörer:innen durch den Logarithmus von den meisten monatlichen Hörer:innen geteilt (Bruno Mars: 130.665.724), um den Wert für die Kategorie Listeners zu bestimmen. Awards, Charts, RIAA und Listeners werden nun addiert, dann durch vier geteilt und anschließend mit 100 multipliziert. So entsteht ein Erfolgsindex der die vier verschiedenen Kategorien von Erfolg gleichmäßig berücksichtigt und die Künstler:innen auf einer Skala von 0 bis 100 einordnet. Diese Berechnung wurde für jede:n Musiker:in durchgeführt.
+
+Rechenweg:
+
+1. grammy = log(1 + nominations + awards) / log(1 + 134)
+
+2. vma = log(1 + nominations + awards) / log(1 + 124)
+
+3. ema = log(1 + nominations + awards) / log(1 + 52)
+
+4. awards = (grammy + vma + ema) / 3
+
+5. hot100 = (101 - peak) / 100
+
+6. b200 = (201 - peak) / 200
+
+7. charts = (hot100 + b200) / 2
+
+8. riaa = riaa / 4
+
+9. listeners = log(listeners) / log(130665724)
+
+10. erfolgsindex = 100 x (awards + charts + riaa + listeners) / 4
+
+# 6. Analyse und Interpretation
+
+Link auf Repository in Github: https://github.com/Luluhackt/Opener_SNA
+
+Link auf Edgelist auf Github:
+https://github.com/Luluhackt/Opener_SNA/blob/main/edgelist_opener.csv
+
+Link auf Nodelist auf Github: https://github.com/Luluhackt/Opener_SNA/blob/main/nodelist_opener.csv
+
+Link Codebuch auf Github: https://github.com/Luluhackt/Opener_SNA/blob/main/Codebook_Opener.md
+
+## 6.1 Das Gesamtnetzwerk
+
+Das Gesamtnetzwerk umfasst 190 Knoten und 162 Beziehungen (siehe
+igraph-Objekt). Es ist gerichtet.
+
+```{r Gesamnetzwerk erstellen, echo=FALSE, message=FALSE, warning=FALSE, paged.print=TRUE}
+
+library(igraph)
+library(tidygraph)
+library(ggraph)
+library(dplyr)
+library(ggplot2)
+library(tidyverse)
+
+# Einlesen der Edge- und Nodelist
+el <- read.csv("https://raw.githubusercontent.com/Luluhackt/Opener_SNA/refs/heads/main/edgelist_opener.csv", header = T, as.is = T, sep = ",")
+nl <- read.csv("https://raw.githubusercontent.com/Luluhackt/Opener_SNA/refs/heads/main/nodelist_opener.csv", header = T, as.is = T, sep = ",")
+
+# Knoten-IDs in der Edgelist mit den IDs in der Nodelist abgleichen und durch ihre Positionen in der Nodelist ersetzen
+el <- el%>%
+  mutate(
+    from = match(from, nl$id),
+    to   = match(to,   nl$id)
+  )
+# Zusammenführen von Edge- und Nodelist als igraph-Objekt s
+s <- tbl_graph(nodes = nl, edges = el, directed = TRUE)
+s
+```
+
+```{r Beschreibung des Netzwerks, message=FALSE, warning=FALSE, paged.print=TRUE}
+# Parameter zu Beschreibung des Netzwerks
+
+## ist das Netzwerk bereits vereinfacht?
+is.simple(s)
+
+## besteht das Netzwerk aus Komponenten?
+## wenn ja, wie vielen?
+is.connected(s)
+components(s)
+
+## Dichte des Netzwerks
+edge_density(s, loops=FALSE)
+
+## Umfang des Netzwerks
+diameter(s)
+
+## Pfaddistanzen (Distance)
+farthest_vertices(s)
+
+## Reziprozität
+reciprocity(s)
+```
+
+Das Netzwerk besteht aus 45 Komponenten und ist damit ein kleinteiliges Netzwerk. Die größte Komponente besteht aus 110 Knoten. Die Dichte eines Netzwerks gibt an wie viele der theoretisch möglichen Beziehungen im Netzwerk tatsächlich im Netzwerk realisiert sind. Hier beträgt die Dichte 0,45 Prozent und ist damit sehr gering. Dazu tragen unter anderem die 26 isolierten Knoten bei, die keine Verbindung zu anderen Knoten haben. Die maximale Pfaddistanz beträgt 4 Schritte. Bei einem gerichteten Netzwerk kann mithilfe der Reziprozität angegeben werden, wie viele Beziehungen ein- beziehungsweise wechselseitig sind. Für dieses Netzwerk liegt die Reziprozität bei 0. Das liegt daran, dass kein Headliner im Verlauf für seinen eigenen Opener eine Show eröffnet hat.
+
+### 6.1.1 Überprüfung Hypothese 1
+
+```{r Vorbereitung Hypothesenprüfung}
+# Teilnetzwerk nur mit echten Opening-Act-Kanten (ohne former bandmember)
+s_opener <- s %>%
+activate(edges) %>%
+filter(relationship != "former bandmember" | is.na(relationship))
+# Degrees berechnen und Gruppierung nach Opener, Headliner und Isolates
+group_hyp <- s_opener %>%
+activate(nodes) %>%
+mutate(
+erfolgsindex = as.numeric(gsub(",", ".", as.character(erfolgsindex))), 
+# Erfolgsindex sicher numerisch machen
+out_degree = centrality_degree(mode = "out"), # Anzahl als Opening Act (from)
+in_degree = centrality_degree(mode = "in"), # Anzahl als Headliner (to)
+total_degree = centrality_degree(mode = "all"), # Anzahl alle Beziehungen
+has_opener = factor(ifelse(out_degree > 0, "Mit Opener-Verbindung", "Ohne Opener-Verbindung")),
+is_isolated = (total_degree == 0)
+) %>%
+as_tibble() # in Tabelle speichern
+```
+
+Die erste Hypothese lautet: Künstler:innen, die als Opener aufgetreten sind, weisen einen höheren Erfolgsindex auf, als Künstler:innen ohne diese Auftritte.
+Zur Überprüfung der Hypothese wurde in den bereits erstellten Gruppen "Mit Opener-Verbindung" und "Ohne Opener-Verbindung" jeweils der Durchschnitt und Median des Erfolgsindexes ausgerechnet. Zur Überprüfung wurde die Berechnung ein zweites Mal ohne die isolierten Knoten durchgeführt, um zu kontrollieren, wie sich das Ergebnis gestaltet, wenn man nur Knoten betrachtet, die überhaupt eine Verbindung haben.
+
+```{r Überprüfung Hypothese 1}
+# Variante A: Alle Künstler*innen (inkl. Isolates)
+group_hyp %>%
+group_by(has_opener) %>% # nach den zuvor bestimmten Regeln gruppieren
+summarise(n = n(), median = median(erfolgsindex), mean = mean(erfolgsindex)) 
+# Anzahl der betroffenen Knoten, Median und Mittelwert ausrechnen
+# Variante B: Sensitivitätsanalyse ohne isolierte Knoten
+group_hyp %>%
+filter(!is_isolated) %>% # Isolierte Knoten ausschließen
+group_by(has_opener) %>% 
+summarise(n = n(), median = median(erfolgsindex), mean = mean(erfolgsindex)) 
+# Anzahl der betroffenen Knoten, Median und Mittelwert ausrechnen
+```
+Künstler:innen, die als Opener aufgetreten sind, weisen sowohl einen höheren Median (85,38), als auch einen höheren Durchschnitt (83,68) im Erfolgsindex auf, als Personen, die nur Headliner waren oder Isolates sind (Median = 70,75; Mittelwert = 65,12). Auch wenn man die Isolates in dieser Rechnung außen vor lässt lässt sich ein ähnliches Verhältnis erkennen (Median = 69,00; Mittelwert = 62,36). Damit bestätigt die statistische Auswertung die Hypothese.
+Es ist wichtig, dass hier die bekanntesten Musiker:innen der Welt betrachtet werden, das bedeutet, dass Opener ihren Platz als Opening-Act bei erfolgreichen Headlinern durch bereits vorhandenen eigenen Erfolg oder Industry-Connections erlangt haben. Außerdem sind auch die Künstler:innen, die hier nur als Headliner aufgeführt sind zum Teil selbst als Opener aufgetreten. Bei der Datenerhebung wurden diese Verbindungen nicht beachtet.
+
+### 6.1.2 Überprüfung Hypothese 2 
+
+Unsere zweite Hypothese ist: Je mehr unterschiedliche Headliner ein:e Künstler:in als Opener unterstützt hat, desto höher ist tendenziell sein:ihr Erfolgsindex.
+Um die Hypothese zu überprüfen wurde eine Spearman-Rangkorrelation berechnet. Dabei wird getestet, ob zwei Werte tendenziell zusammen steigen oder fallen (Spearman, 1940, S. 74). Dieser Test eignet sich, wenn zwei Variablen sich nicht geradlinig gemeinsam verändern. Dabei ergibt sich ein Ergebnis zwischen minus eins und plus eins. Ein Wert von plus eins weist auf einen perfekten positiven Zusammenhang hin, das heißt, wenn ein Wert steigt, steigt der andere auch. Null bedeutet, dass es keinen erkennbaren Zusammenhang zwischen den beiden Variablen gibt und minus eins, dass es einen perfekten negativen Zusammenhang gibt, also wenn ein Wert steigt, sinkt der andere.
+
+```{r Überprüfung Hypothese 2}
+# Variante A: Gesamtstichprobe
+cor.test(group_hyp$out_degree, group_hyp$erfolgsindex, method = "spearman", exact = FALSE) 
+# Mit Spearman-Test Zusammenhang zwischen Opener-Verbindung (Out-Degree) und Erfolgsindex berechnen
+# Variante B: Zusammenhang nur bei aktiven Openern
+group_opener_only <- group_hyp %>% filter(out_degree > 0)
+cor.test(group_opener_only$out_degree, group_opener_only$erfolgsindex, method = "spearman", exact = FALSE) 
+# Mit Spearman-Test Zusammenhang zwischen Opener-Verbindung (Out-Degree) und Erfolgsindex berechnen
+```
+Betrachtet man alle Künstler:innen zusammen, erkennt man einen mittelstarken positiven Zusammenhang (Spearman-(rho) = 0,48). Das heißt Künstler:innen mit mehr Opening-Act-Verbindungen haben tendenziell auch einen höheren Erfolgsindex.
+Betrachtet man jedoch nur Künstler:innen mit mindestens einer Verbindung ist der Zusammenhang sehr schwach ((rho) = 0,06).
+Für die Hypothese bedeutet das, dass in der Gesamtstichprobe die Hypothese unterstützt wird. Aber unter den Künstler:innen, die bereits mindestens eine Verbindung haben, findet sich kein überzeugender Zusammenhang zwischen der Anzahl der Verbindungen und dem Erfolg. Der positive Gesamtbefund könnte also vor allem daran liegen, dass Künstler:innen mit Verbindungen erfolgreicher sind als Künstler:innen ohne Verbindungen (H1) und nicht daran, dass jede zusätzliche Verbindung mit mehr Erfolg einhergeht.
+
+### 6.1.3 Überprüfung Hypothese 4
+
+H4: Künstler:innen, die mehrmals als Opening Act für Künstler:innen auftreten, haben mehr Erfolg als die, die nur einmal auftreten.
+Die Hypothese wird überprüft, indem für jede:n Künstler:in gezählt wird, wie viele Tourstops sie als Opening Act insgesamt gespielt hat. Dabei werden fehlende Stop-Angaben (NA) nicht als 0 gewertet, sondern aus dem Test ausgeschlossen, um das Ergebnis nicht zu verzerren. Dann wird per Spearman-Korrelation (siehe Hypothese 2) geprüft, ob mehr Stops mit einem höheren Erfolgsindex zusammenhängen.
+
+```{r Überprüfung Hypothese 4}
+# Kanten vorbereiten: Stops numerisch, fehlende Angaben markieren
+s_opener <- s_opener %>%
+  activate(edges) %>%
+  mutate(
+    stops_num   = as.numeric(stops), #Stops sicher numerisch machen
+    stops_0     = ifelse(is.na(stops_num), 0, stops_num),  
+    # NA wird als 0 gezählt, nur fürs Aufsummieren
+    hat_angabe  = as.numeric(!is.na(stops_num)) # Ist die Anzahl der Stops bekannt? 1 = Ja / 2 = Nein
+  )
+
+# Degrees und Stops pro Knoten berechnen
+group_hyp <- s_opener %>%
+  activate(nodes) %>%
+  mutate(
+    erfolgsindex = as.numeric(gsub(",", ".",    as.character(erfolgsindex))), 
+    # Erfolgsindex sicher numreisch machen
+    out_degree  = centrality_degree(mode = "out"), # Anzahl ausgehende Kanten als Opening Act (from)
+    stops_summe = centrality_degree(weights = stops_0, mode = "out"), 
+    # Summe der Stops als Opener, über Weight damit sie nicht nur gezählt, sondern addiert werden
+    n_mit_angabe = centrality_degree(weights = hat_angabe, mode = "out"), 
+    # Kantenzahl mit bekannter Stop-Zahl
+    stops_out = ifelse(out_degree > 0 & n_mit_angabe == 0, NA_real_, stops_summe), 
+    # Opener, bei denen keine einzige Stop-Zahl bekannt ist, werden auf NA gesetzt. Künstler die nicht Opener waren, behalten echte 0
+  ) %>%
+  as_tibble()
+# Variante A: Gesamtstichprobe
+cor.test(group_hyp$stops_out, group_hyp$erfolgsindex, 
+         # Prüft den Zusammenhang der Summe der Stops und dem Erfolgsindex
+         method = "spearman", exact = FALSE)
+# Variante B: nur Knoten, die mindestens einmal als Opener aufgetreten sind
+group_hyp_B <- group_hyp %>%
+  filter(out_degree > 0)
+
+cor.test(group_hyp_B$stops_out, group_hyp_B$erfolgsindex,
+         method = "spearman", exact = FALSE)
+```
+Ähnlich wie bei Hypothese 2, lässt sich bei der Betrachtung aller Knoten ein mittelstarker positiver Zusammenhang zwischen den zwei Variablen erkennen (Spearman-(rho) = 0,51). Betrachtet man allerdings nur Künstler:innen, die eine Opening-Act-Verbindung haben, also mindestens einen Tourstop, ist der Zusammenhang deutlich schwächer (Spearman-(rho) = 0,11). Das bedeutet, auch hier könnte der höhere Erfolg daran liegen überhaupt als Opener aufgetreten zu sein, und nicht daran besonders oft supportet zu haben.
+
+## 6.2 Teilnetzwerke
+
+### 6.2.1 Überprüfung Hypothese 3
+
+Die dritte Hypothese lautet: Je nach Genre lassen sich unterschiedliche Ausprägungen des Phänomens der Hypothese 1 erkennen.
+Zur Überprüfung der Hypothese wurden die bereits erstellten Gruppen "Mit Opener-Verbindung" und "Ohne Opener-Verbindung" jeweils nach Genre aufgeteilt. Die Genres Country und Sonstiges, wurden bei der Überprüfung außen vor gelassen, da sie nur aus isolierten Knoten bestehen und sich so kein Vergleich zu Knoten mit Opener-Verbindung ziehen lässt. In den Genres wurde jeweils der  Median des Erfolgsindexes für die Gruppen "Mit Opener-Verbindung" und "Ohne Opener-Verbindung" ausgerechnet.
+
+```{r Überprüfung Hypothese 3}
+# Überprüfung H1 in Genres (für Hauptgenres mit ausreichender Fallzahl)
+group_genres <- group_hyp %>% filter(genre %in% c("Pop", "Rock", "Hiphop", "Latin")) 
+# "Mit Opener-Verbindung"- und "Ohne Opener-Verbindung"-Gruppen nach Genre unterteilen
+group_genres %>%
+group_by(genre) %>%
+summarise(
+n_mit = sum(out_degree > 0), # Anzahl der Knoten mit Verbindung in den Genres
+n_ohne = sum(out_degree == 0), # Anzahl der Knoten ohne Verbindung in den Genres
+median_mit = median(erfolgsindex[out_degree > 0]), #Median von Erfolgsindex mit Verbindung ausrechnen
+median_ohne = median(erfolgsindex[out_degree == 0]), 
+#Median von Erfolgsindex ohne Verbindung ausrechnen
+)
+```
+Mit diesen Ergebnissen lässt sich Hypothese 3 bestätigen. Es zeigt sich, dass sich je nach Genre Unterschiede zwischen Opening-Act-Verbindungen und Erfolg der Künstler:innen erkennen lassen. Im Hiphop (Median: 89,50 mit Verbindung vs. 76,88 ohne Verbindung), Pop (Median: 87,75 mit Verbindung vs. 74,5 ohne Verbindung) und Rock (Median: 77,25 mit Verbindung vs. 66,5 ohne Verbindung) weisen Künstler:innen mit Opener-Verbindung einen höheren Erfolgsindex auf als Künstler:innen ohne eine solche Verbindung. Im Latin-Genre zeigt sich hingegen kein signifikanter Unterschied.
+In den folgenden Visualisierungen lässt sich dieser Unterschied beispielhaft in den Teilnetzwerken Latin und Hiphop erkennen. Latin ist ein kleineres und weniger vernetztes Teilnetzwerk. Man erkennt, dass die isolierten Knoten tendenziell größer sind, als die Knoten mit Verbindungen. Bei dem Hiphop-Netzwerk ist das genau umgekehrt.
+Die Boxplots zeigen ebenfalls die Unterschiede in den verschiedenen Genre. Der dicke Strich ist der Median, die Box zeigt die mittleren 50 Prozent der Werte (Interquartilsabstand), die dünnen Striche (Whisker) reichen vom Minimum zum Maximum und die Punkte sind Ausreißerwerte. Die Boxplots wurden für alle Netzwerke erstellt, die in die Untersuchung von H3 eingeflossen sind. Hier zeigt sich, dass die Boxen der Gruppen mit Opener-Verbindungen insgesamt schmaler und mit weniger Streuung sind. Das heißt sie sind nicht nur erfolgreicher (außer bei Latin), sondern auch homogener.
+
+```{r Vergleich Visualisierungen zu Hypothese 3}
+s_latin <- s %>% # Netzwerk nach Latin filtern
+  activate(nodes) %>%
+  filter(genre == "Latin")
+
+set.seed(123) # Visualisierung mit Genrefarben und Knotengrößen nach Erfolgsindex
+ggraph(s_latin, layout = "graphopt") +
+  geom_edge_link(aes(edge_linetype = relationship),
+                 color = "gray50", edge_width = 0.5, 
+                 arrow = arrow(length = unit(0.2, "cm")), 
+                 show.legend = FALSE)+
+  geom_node_point(aes(size = erfolgsindex), color = "violet", alpha = 0.8) +
+  geom_node_text(aes(label = name), repel = TRUE, size = 3, color = "black") +
+  scale_edge_linetype_manual(values = c(
+    "concert"       = "solid",
+    "tour"        = "solid",
+     "unclear" = "solid",
+    "former bandmember"  = "dotted"))+
+  labs(title = "Teilnetzwerk Latin", subtitle = "Gerichtet vom Opener zum Headliner, Knotengröße nach Erfolgsindex")+
+  theme_void() +
+  theme(legend.position = "none")
+
+s_hiphop <- s %>%
+  activate(nodes) %>%
+  filter(genre == "Hiphop")
+
+set.seed(123)
+ggraph(s_hiphop, layout = "graphopt") +
+  geom_edge_link(aes(edge_linetype = relationship),
+                 color = "gray50", edge_width = 0.5, 
+                 arrow = arrow(length = unit(0.2, "cm")), 
+                 show.legend = FALSE)+
+  geom_node_point(aes(size = erfolgsindex), color = "lightcoral", alpha = 0.8) +
+  geom_node_text(aes(label = name), repel = TRUE, size = 3, color = "black") +
+  scale_edge_linetype_manual(values = c(
+    "concert"       = "solid",
+    "tour"        = "solid",
+    "unclear" = "solid",
+    "former bandmember"  = "dotted"))+
+  labs(title = "Teilnetzwerk Hiphop", subtitle = "Gerichtet vom Opener zum Headliner, Knotengröße nach Erfolgsindex")+
+  theme_void() +
+  theme(legend.position = "none")
+
+# Boxplot: Gruppenvergleich nach Genre (H3)
+group_genres <- group_hyp %>%
+  filter(genre %in% c("Pop", "Rock", "Hiphop", "Latin")) %>%
+  mutate(has_opener = factor(ifelse(out_degree > 0, "Mit Opener-Verbindung", "Ohne Opener-Verbindung"), levels = c("Ohne Opener-Verbindung", "Mit Opener-Verbindung")))
+
+ggplot(group_genres, aes(x = genre, y = erfolgsindex, fill = has_opener)) +
+  geom_boxplot(alpha = 0.8, outlier.shape = 21, position = position_dodge(width = 0.8)) +
+  labs(
+    title = "Erfolgsindex nach Opener-Status und Genre",
+    x = "Genre",
+    y = "Erfolgsindex",
+    fill = "Opening-Act-Verbindung"
+  ) +
+  theme_minimal()
+```
+
+## 6.3 Positionale Maße
+
+```{r Zentralitätsmaße}
+zentralitaet_gesamt <- s_opener %>%
+  activate(nodes) %>%
+  mutate(
+    out_degree = centrality_degree(mode = "out"),
+    in_degree = centrality_degree(mode = "in"),
+    total_degree = centrality_degree(mode = "all"),
+    betweenness = centrality_betweenness(
+      directed = TRUE,
+      normalized = TRUE
+    )
+  ) %>%
+  as_tibble()
+```
+ 
+```{r höchster Outdegree}
+zentralitaet_gesamt %>%
+  arrange(desc(out_degree)) %>%
+  select(name, genre, erfolgsindex, out_degree,
+         in_degree, total_degree, betweenness)
+```
+Die Auswertung des Out-Degrees zeigt, dass Maroon 5 mit acht Verbindungen die meisten Auftritte als Opening Act im untersuchten Netzwerk aufweist. Dahinter folgen RAYE mit sieben und Zara Larsson mit sechs Verbindungen. Ein hoher Out-Degree bedeutet allerdings nicht automatisch einen höheren Erfolgsindex. So weisen beispielsweise RAYE und Zara Larsson trotz ihrer überdurchschnittlichen Opening-Act-Verbindungen niederigere Erfolgswerte auf als einige Künstler:innen mit weniger Verbindungen. Die Ergebnisse zeigen damit, dass die Anzahl der Opening-Act-Auftritte allein nicht ausschlaggebend für den Erfolg eines:einer Künstler:in ist.
+
+```{r In Degree}
+zentralitaet_gesamt %>%
+  arrange(desc(in_degree)) %>%
+  select(name, genre, erfolgsindex, in_degree) %>%
+  head(10)
+```
+Die Ergebnisse zeigen, dass Taylor Swift mit einem In-Degree von 6 die meisten eingehenden Verbindungen aufweist. Das bedeutet, dass sechs verschiedene Künstler:innen bei ihr als Opening Act aufgetreten sind. Auffällig ist, dass unter den Künstler:innen mit den höchsten In-Degree-Werten viele einen hohen Erfolgsindex haben. Das könnte darauf hindeuten, dass erfolgreiche Künstler:innen häufiger als Headliner auftreten und dadurch mehr Opening-Act-Verbindungen haben. Allerdings lässt sich aus dieser Analyse kein Zusammenhang zwischen In-Degree und Erfolg ableiten.
+
+```{r höchster betweeness wert}
+zentralitaet_gesamt %>%
+  arrange(desc(betweenness)) %>%
+  select(name, genre, erfolgsindex, betweenness,
+         out_degree, in_degree)
+```
+Die Auswertung zeigt, dass Taylor Swift mit dem höchsten Betweenness-Wert (0,00169) eine wichtige Vermittlerposition im Netzwerk einnimmt. Auffällig ist, dass sie auch beim Erfolgsindex mit 97,50 den höchsten Wert aufweist. Ob eine solche Vermittlerposition aber auch mit höherem Erfolg zusammenhängt, oder sich eher aus dem Erfolg ergibt, lässt sich anhand der Berechnung nicht feststellen. 
+Es fällt außerdem auf, dass in der Rangliste der höchsten Betweenness-Werte ausschließlich Künstler:innen aus den Genres Pop und Hiphop vertreten sind. 
+
+# 7. Visualisierung des Netzwerks
+
+Für eine übersichtlichere Darstellung des Gesamtnetzwerks wurde entschieden, die Isolates aus der Visualisierung auszuschließen.
+
+```{r Erstellung Netzwerk ohne Isolates}
+# Eingehende und ausgehende Kanten für alle Knoten in s berechnen
+s_deg <- degree(s, mode="all")
+s_deg
+
+# Teilnetzwerk: Alle Knoten mit mindestens einer Verbindung (Degree >= 1)
+connected <- s %>%
+  activate(nodes) %>%
+  filter(s_deg > 0)
+```
+
+```{r Visualisierung des Gesamtnetzwerks ohne Isolates, fig.height=10, fig.width=12, message=TRUE, warning=TRUE, paged.print=TRUE}
+# Visualisierung mit eingefärbten Knoten nach Genre und gepunkteten Linien 
+# von früheren Bandmitgliedern zur Band
+set.seed(123)
+ggraph(connected, layout = "graphopt") +
+  geom_edge_link(aes(edge_linetype = relationship),
+                 color = "gray50", edge_width = 0.5, 
+                 arrow = arrow(length = unit(0.2, "cm")), 
+                 show.legend = FALSE)+
+  geom_node_point(size = 2, alpha = 0.8, aes(fill = genre),  color = "black",    
+    stroke = 0.5, shape = 21 ) +
+  geom_node_text(aes(label = name), repel = TRUE, size = 3, color = "black") +
+  scale_fill_manual(values = c("Pop" = "lightblue", "Hiphop" = "lightcoral", "Rock" = "lightgreen", "Country" = "lightpink", "Latin" = "violet", "Sonstiges" = "orange")) +
+  scale_edge_linetype_manual(values = c(
+    "concert"       = "solid",
+    "tour"        = "solid",
+    "unclear" = "solid",
+    "former bandmember"  = "dotted"))+
+  labs(title = "Hauptnetzwerk Opener", subtitle = "Gerichtet vom Opener zum Headliner, ohne isolierte Knoten")+
+  theme_void() +
+  theme(legend.position = "top")
+```
+
+# 8. Limitationen und Fazit
+
+## 8.1 Limitationen
+
+Bei der Interpretation der vorliegenden Ergebnisse sind mehrere methodische, datenbezogene und strukturelle Limitationen zu berücksichtigen, die auf das Forschungsdesign, die Beschaffenheit der erhobenen Netzwerkdaten und die Qualität der Quellen zurückzuführen sind.
+Der Datensatz, der die Grundlage der Forschung bildet, unterliegt einer zeitlichen Momentaufnahme: die Top 100 Spotify-Künstler:innen begrenzen sich auf den Stichtag des 23. Juli 2026. Dadurch werden aktuelle Veröffentlichungen, laufende Sommertourneen, Festivalauftritte oder kurzfristige Social-Media-Hypes überproportional stark repräsentiert, während Acts ohne aktuelle Kampagnen im Sommer 2026 verzerrt erscheinen. Hinzu kommt, dass Künstler:innen mit einer jahrzehntelangen Laufbahn naturgemäß deutlich mehr Zeit hatten, Opener-Verbindungen einzugehen und Award-Gewinne zu erhalten, als Newcomer:innen. Außerdem können verstorbene Künstler:innen (wie Michael Jackson, Juice WRLD oder Mac Miller) sowie aufgelöste Bands (wie One Direction oder R.E.M.) keine neuen Verbindungen oder aktuellen Preise mehr hinzugewinnen, was ihre Position im Erfolgsindex einschränkt und diesen verzerrt.
+Unter anderem deshalb lässt sich musikalischer Erfolg nur bedingt objektiv quantifizieren, weshalb der konstruierte Erfolgsindex spezifische Verzerrungen aufweist. Durch die ausschließliche Heranziehung monatlicher Spotify-Hörer:innenzahlen werden andere relevante Hörer:innenzahlen wie andere Streaming-Dienste (wie Apple Music, Amazon Music oder YouTube), Radio und physische Verkaufszahlen nicht berücksichtigt. Zudem ist der Index sowie das gesamte Netzwerk stark auf den US-amerikanischen Markt zugeschnitten, da sowohl die Billboard-Charts als auch die RIAA-Zertifizierungen primär den US-Markt abbilden und lateinamerikanische oder europäische Acts strukturell benachteiligen können. Ebenso benachteiligt die Gewichtung moderner Musikpreise wie EMAs und VMAs historische Künstler:innen wie Queen, da die Band vor der Etablierung dieser Preisverleihungen ihre Höhepunkte hatte.
+Auf Ebene der Netzwerkkonstruktion ergibt sich eine wesentliche Einschränkung aus der unidirektionalen Erhebung. Opening-Act-Verbindungen wurden ausgehend vom ursprünglichen Datensatz recherchiert, ohne die aus diesen Verbindungen entstandenen Headliner:innen auf ihre eigenen früheren Opener-Verbindungen hin zu überprüfen. Gleichzeitig begrenzt sich der Datensatz auf bereits erfolgreiche Künstler:innen aus den Top 100, während kleinere, erfolglose Opener im Netzwerk vollständig fehlen. Das begründet unter anderem, warum 27 Knoten (darunter global erfolgreiche Künstler:innen wie Bad Bunny oder Shakira) im bereinigten Opening-Act-Netzwerk vollständig isoliert bleiben. 
+Erschwert wurde die Datenerhebung durch eine teilweise lückenhafte und widersprüchliche Quellenlage, insbesondere bei älteren Konzerten und Touren vor der Jahrtausendwende, was sich im Datensatz in fehlenden Angaben zu Beziehungstyp (16 Fälle), Tourreichweite (26 Fälle) und Tourstopps (41 Fälle) niederschlägt. 
+Da aufgrund der Forschungslücke kaum auf etablierte Erhebungsstandards zurückgegriffen werden konnte, wurden Codierungsentscheidungen experimentell getroffen. Zudem wurden Trans-Genre-Verbindungen in den Teilnetzwerk-Analysen durch die isolierte Filterung nach Hauptgenres ausgeblendet, obwohl insbesondere Pop-Acts im Gesamtnetzwerk 33 ausgehende Verbindungen in andere Genres aufweisen. 
+Schließlich bleibt offen, ob Opening-Act-Auftritte als Karrieresprungbrett zum Erfolg führten oder ob Künstler:innen umgekehrt erst aufgrund eines bereits bestehenden Grund-Erfolgs oder viraler Social-Media-Trends als Support-Acts für größere Künstler:innen gebucht wurden.
+
+## 8.2 Fazit
+
+Die vorliegende Forschung zeigt, dass Opening-Act-Verbindungen eine Rolle für den Erfolg von Künstler:innen in der Musikbranche spielen können. Die zentrale Forschungsfrage, wie sich Künstler:innen ohne solche Verbindungen unterscheiden, lässt sich dahingehend beantworten, dass Künstler:innen, die bei anderen Künstler:innen Opening-Act waren, insgesamt höhere Erfolgsindikatoren aufweisen. Dies deutet darauf hin, dass Auftritte als Voract eine Möglichkeit bieten, die eigene Sichtbarkeit zu erhöhen. 
+Die erste Hypothese konnte bestätigt werden. Künstler:innen mit mindestens einer Opening-Act-Verbindung weisen sowohl einen höheren Median, als auch einen höheren durchschnittlichen Erfolgsindex auf als Künstler:innen ohne eine solche Verbindung. Dieses Ergebnis deutet darauf hin, dass Opening-Act-Auftritte eine relevante Rolle für die Sichtbarkeit und Positionierung innerhalb der Musikbranche spielen können. 
+Die genrebezogene Untersuchung bestätigt die Annahme, dass sich dieser Zusammenhang je nach Musikrichtung unterschiedlich ausgeprägt zeigt. Im Hiphop, Pop und Rock weisen Künstler:innen mit Opening-Act-Verbindungen jeweils höhere Erfolgswerte auf als jene ohne entsprechende Verbindungen. Die Bedeutung der Opening-Act-Verbindungen scheint somit nicht auf ein bestimmtes Genre beschränkt zu sein. 
+Hinsichtlich der zweiten Teilfrage, ob die Anzahl der Opening-Act-Verbindungen beziehungsweise Auftritte einen Einfluss auf den Karriereerfolg hat, ergibt sich hingegen kein eindeutiges Bild. Zwar zeigt sich über alle Künstler:innen hinweg ein mittelstarker positiver Zusammenhang zwischen der Anzahl der Verbindungen beziehungsweise Auftritte und dem Erfolgsindex. Diese fallen jedoch deutlich schwächer aus, wenn nur Künstler:innen berücksichtigt werden, die bereits als Opener aufgetreten sind. Daraus lässt sich schließen, dass weniger die Häufigkeit solcher Verbindungen ausschlaggebend ist, sondern vielmehr der grundsätzliche Zugang zu ihnen. Ein zusätzlicher Erfolgsvorteil durch mehrere unterschiedliche Headliner oder wiederholte Auftritte lässt sich anhand der Ergebnisse nicht eindeutig erkennen. 
+Zusammenfassend lässt sich die Forschungsfrage dahingehend beantworten, dass Künstler:innen mit Opening-Act-Verbindungen im untersuchten Datensatz insgesamt höhere Erfolgsindikatoren aufweisen als Künstler:innen ohne solche Verbindungen. Allerdings sind Opening-Act-Auftritte nur ein möglicher Faktor für den Karriereerfolg und bestimmen diesen nicht allein. Die Ergebnisse weisen darauf hin, dass insbesondere der Zugang zu etablierten Netzwerken und deren Publikum eine Rolle spielt. Ob daraus langfristiger Erfolg entsteht, hängt allerdings von weiteren Faktoren ab.
+
+# 9. Literatur und Anhang
+
+## 9.1 Verwendete Literatur
+Apruzzese, J. (2024). Did you catch the opener? … Exploring the transformative dynamics of opening performances: A quantitative analysis on streaming for emerging artists. Journal of the Music and Entertainment Industry Educators Association, 24(1). https://doi.org/10.2478/meiea-2024-0001
+
+Benedek, M., Calisgan, G. Y., & Saretzki, J. (2025). How do creative professionals stand out? Comparing the creative potential of musicians and actors to non-artists. Personality and Individual Differences, Artikel 112993. https://doi.org/[DOI]
+
+Kang, I., Mandulak, M., & Szymanski, B. K. (2022). Analyzing and predicting success of professional musicians. Scientific Reports, 12, Artikel 21838. https://doi.org/10.1038/s41598-022-25430-9
+
+Kimenai, F., & Winter, C. (2024). The European music ecosystem [Diskussionspapier]. MME Music Dialogue. https://vnpf.nl/content/uploads/2025/01/MME-Dialogue_The-European-Music-Ecosystem.pdf (Zugriff 24.11.2026)
+
+Park, J., Celma, O., Koppenberger, M., Cano, P., & Buldú, J. M. (2007). The social network of contemporary popular musicians. International Journal of Bifurcation and Chaos, 17(7), 2281–2288. https://doi.org/10.1142/S0218127407018385
+
+Spearman, C. (1904). The proof and measurement of association between two things. The American Journal of Psychology, 15(1), 72–101. https://doi.org/10.2307/1412159
+
+https://sites.utexas.edu/sos/guided/inferential/numeric/bivariate/rankcor/
+
+## 9.2 Codebuch (Link auf Github)
+
+Link zum Codebuch auf Github: https://github.com/Luluhackt/Opener_SNA/blob/main/Codebook_Opener.md
+
+## 9.3 Verwendete Datenquellen (Link auf Github Edge- und Nodelist)
+
+Link zur Edgelist auf Github:
+https://github.com/Luluhackt/Opener_SNA/blob/main/edgelist_opener.csv
+
+Link zur Nodelist auf Github:
+https://github.com/Luluhackt/Opener_SNA/blob/main/nodelist_opener.csv
+
+## 9.4 Komplettes annotiertes RNotebook (Link auf Github)
+
+Link zum RNotebook auf Github:
+*GANZ ZUM SCHLUSS AUSFÜLLEN*
+
+## 9.5 Teilnehmerinnen des Projekts und Arbeitsaufwand im Projekt
+
+### 9.5.1 Arbeitsaufwand
+
+Charlotte Kammerer: ca. 80 Stunden 
+Luisa Arnold: ca. 130 Stunden
+Charlotte Jung: ca. 85 Stunden
+Jule Weinmann: ca. 80 Stunden
+Maja Pieszkur: ca. 85 Stunden
+Amely Dubovoy: ca. 90 Stunden
+
+### 9.5.2 MVP
+
+MVP: Luisa Arnold
+Luisa Arnold hatte sich am tiefsten in R-Studio eingelesen und dadurch den besten Überblick über alle Prozesse. Das führte allerdings auch dazu, dass ein Großteil der anfallenden Aufgaben an ihr hängen blieb (siehe Teamevaluation). Da sie somit die meisten Arbeitsstunden geleistet hat, haben wir im Team gemeinsam beschlossen, ihr den Titel “MVP” zu verleihen.
+
+PS: Most valuable Pferd: Chios
+
+### 9.5.3 Teamevaluation
+
+Zu Beginn der Untersuchung haben wir uns in zwei Gruppen aufgeteilt. Dabei waren Charlotte Kammerer und Luisa Arnold für die Arbeit mit R-Studio verantwortlich. Charlotte Junge, Jule Weinmann, Maja Pieszkur und Amely Dubovoy übernahmen überwiegend Recherche und Datenerhebung. Im weiteren Prozess haben sich Maja Pieszkur und Jule Weinmann um den Artikel für das edit.-Magazin gekümmert. Amely Dubovoy und Charlotte Jung haben weiterhin bei der Auswertung der Daten und Überprüfung der Hypothesen unterstützt. Diese Aufteilung war vor allem für den Anfang der Datenerhebung und den anschließenden Faktencheck eine gute Entscheidung. Hier konnte jedes Teammitglied vor allem für die Edge- und Nodelist einen großen Teil selbständig erarbeiten. Allerdings hat sich im Laufe der Arbeit herausgestellt, dass die Arbeit mit R-Studio zu sehr auf Luisa Arnold verlagert wurde. Dadurch, dass sie sich am stärksten in R-Studio eingearbeitet hatte und den besten Überblick und Zugang hatte, hing der weitere Prozess stark von ihr ab. Im Nachhinein hätten wir die Arbeit mit R-Studio besser auf mehrere Personen aufteilen müssen. 
+Die Kommunikation und das Arbeitsklima in der Gruppe haben gut funktioniert. So konnten wir die Arbeit effektiv delegieren und uns gegenseitig regelmäßig auf den neuesten Stand unserer Aufgaben bringen. Mit der Zeit haben wir alle einen immer besseren Überblick über das Thema bekommen und gemerkt, wie sehr es uns interessiert. Deshalb sind wir weiterhin motiviert geblieben und konnten unseren Fokus auf die wichtigsten Bestandteile unserer Arbeit schärfen. Dies ist uns nicht immer leichtgefallen, da es kaum wissenschaftliche Arbeit gab, an der wir uns für unsere Forschung orientieren konnten. Dass wir uns hier auf wissenschaftlichem Neuland bewegten, war nicht immer leicht, aber es hat uns im Endeffekt vermutlich stärker mit unserem Thema verbunden, weil wir alles selbstständig erarbeiten mussten. 
+In Bezug auf die Zeiteinteilung hätten wir mit der Analyse unseres Netzwerks früher anfangen sollen. So hätten wir uns mit dem Näherrücken der Deadlines etwas Stress ersparen können. Auch den Artikel für das edit.Magazin hätten wir während der Analyse früher mitbedenken sollen. So ist es uns schwergefallen, uns zu entschieden, auf welchen Aspekt wir uns im Artikel konzentrieren sollten. Dadurch dass die edit.-Teammitglieder weniger in die Arbeit mit R-Studio eingebunden waren, hat sich auch hier das Problem der Aufgabenverteilung gezeigt. 
+Dennoch konnten wir uns als Team aufeinander verlassen und haben auch schwierige Phasen unserer Netzwerkanalyse überstanden. Mit dem Endergebnis unserer Arbeit sind wir in Anbetracht vieler Schwierigkeiten sehr zufrieden und können sagen, dass uns die Untersuchung von Verbindungen zwischen Open- und Mainacts sowohl mit Skills in der sozialen Netzwerkanalyse als auch in Teamwork bereichert hat.
+
+## 9.6 Quellen zur Datenerhebung
+
+Bruno Mars
+
+https://en.wikipedia.org/wiki/Palm_Trees_%26_Power_Lines_Tour 
+https://www.setlist.fm/  
+https://www.imdb.com/de/name/nm3960069/awards/#ev0004793  
+https://en.wikipedia.org/wiki/Bruno_Mars  https://www.billboard.com/artist/bruno-mars/   
+
+Justin Bieber
+
+https://en.wikipedia.org/wiki/Taylor_Swift 
+https://www.imdb.com/de/name/nm3595501/awards/  
+https://de.wikipedia.org/wiki/Justin_Bieber 
+https://www.billboard.com/artist/justin-bieber/  
+
+The Weeknd
+
+https://en.wikipedia.org/wiki/Would_You_Like_a_Tour%3F  
+https://en.wikipedia.org/wiki/The_20/20_Experience_World_Tour  
+https://www.imdb.com/de/name/nm1070597/awards/?ref_=nm_awd#ev0004793  
+https://de.wikipedia.org/wiki/The_Weeknd
+https://www.billboard.com/artist/the-weeknd/  
+
+Rihanna
+
+https://en.wikipedia.org/wiki/The_Sweet_Escape_Tour  
+https://en.wikipedia.org/wiki/Rihanna:_Live_in_Concert   
+https://www.imdb.com/de/name/nm1982597/awards/#ev0004793  
+https://www.billboard.com/artist/rihanna/  
+
+Shakira
+
+https://www.imdb.com/de/name/nm0787680/awards/#ev0004793  
+https://en.wikipedia.org/wiki/Shakira#Artistry  
+https://www.billboard.com/artist/shakira/   
+
+Michael Jackson
+
+https://www.imdb.com/de/name/nm0001391/awards/#ev0004793  
+https://de.wikipedia.org/wiki/Michael_Jackson  
+https://www.billboard.com/artist/michael-jackson/  
+
+Taylor Swift
+
+https://en.wikipedia.org/wiki/Fearless_Tour  
+https://en.wikipedia.org/wiki/List_of_Taylor_Swift_live_performances   
+https://www.imdb.com/de/name/nm2357847/awards/#ev0004793  
+https://de.wikipedia.org/wiki/Taylor_Swift  
+https://www.billboard.com/artist/taylor-swift/  
+
+Bad Bunny
+
+https://www.imdb.com/de/name/nm9559545/awards/#ev0003172    
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Bad_Bunny  
+https://de.wikipedia.org/wiki/Bad_Bunny  
+https://www.billboard.com/artist/bad-bunny/  
+
+Lady Gaga
+
+https://en.wikipedia.org/wiki/The_Fame_Ball_Tour  
+https://en.wikipedia.org/wiki/List_of_Lady_Gaga_live_performances  
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Lady_Gaga 
+https://en.wikipedia.org/wiki/Lady_Gaga  
+https://www.billboard.com/artist/lady-gaga/  
+
+Ariana Grande
+
+https://en.wikipedia.org/wiki/Believe_Tour   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Ariana_Grande  
+https://en.wikipedia.org/wiki/Ariana_Grande  
+https://www.billboard.com/artist/ariana-grande/  
+
+Coldplay
+
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Coldplay   
+https://timeline.coldplay.com/article/supporting-muse/  
+https://en.wikipedia.org/wiki/Coldplay 
+https://www.billboard.com/artist/coldplay/  
+
+Drake
+
+https://www.okayplayer.com/drake-opens-for-lil-wayne-during-welcome-to-tha-carter-toronto-tour-stop/649617   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Drake  
+https://www.billboard.com/artist/drake/  
+https://en.wikipedia.org/wiki/Drake_(musician)  
+
+Katy Perry
+
+https://en.wikipedia.org/wiki/2009_Summer_Tour   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Katy_Perry  
+https://www.albumoftheyear.org/artist/187-katy-perry/  
+https://www.billboard.com/artist/katy-perry/  
+
+Pitbull
+
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Pitbull  
+https://www.allmusic.com/artist/pitbull-mn0000350685  
+https://www.billboard.com/artist/pitbull/  
+
+David Guetta
+
+https://en.wikipedia.org/wiki/Diamonds_World_Tour   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_David_Guetta  
+https://www.cedarsoundstudios.com/blogs/news/is-david-guetta-edm-house-or-pop-here-s-the-genre-breakdown?srsltid=AU7gw4XXRaoIW_pU-4o_R48JjsTn9kqFHk-i2VzYfyXeLQ05iI1Ot0Oy  
+https://www.billboard.com/artist/david-guetta/  
+
+Ed Sheeran
+
+https://www.musicbusinessworldwide.com/i-wake-up-every-day-and-i-dont-know-what-is-going-to-happen-life-is-never-dull/  
+https://jezpotter.dunked.com/grumpy-old-management  
+https://www.billboard.com/artist/ed-sheeran/  
+https://www.iamgrumpy.com/  
+https://en.wikipedia.org/wiki/The_Red_Tour  
+https://edsheeran.fandom.com/wiki/%2B_Tour   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Ed_Sheeran  
+https://www.albumoftheyear.org/artist/2051-ed-sheeran/  
+
+Calvin Harris
+
+https://www.instagram.com/p/DRcqkQejiZG/?hl=de  
+https://hq.rostr.cc/insider/news/calvin-harris-signs-with-wasserman-music  
+https://en.wikipedia.org/wiki/Calvin_Harris  
+https://calvin-harris.fandom.com/wiki/I_Created_Disco  
+https://www.concertarchives.org/bands/calvin-harris?date=past&page=75#concert-table  
+https://radioua.lt/artists/calvin-harris-13  
+https://www.bbc.com/news/newsbeat-14339845   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Calvin_Harris	 
+https://www.sonymusic.co.uk/artist/calvin-harris/  
+https://www.allmusic.com/artist/calvin-harris-mn0000945951  
+https://www.billboard.com/artist/calvin-harris/  
+
+Maroon5
+
+https://news.pollstar.com/2023/08/21/impact-nextgen-chris-maguire/	 
+https://bookingagentinfo.com/celebrity/maroon-5/  
+https://www.hitsdailydouble.com/news/business/the-managers-full-stop-full-throttle-2025-06-30  
+https://www.outsideonline.com/outdoor-adventure/one-crazy-summer/    
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Maroon_5  
+https://www.billboard.com/music/music-news/a-dozen-acts-set-for-jeep-world-second-stage-75450/  
+https://www.billboard.com/music/music-news/john-mayer-lining-up-2004-dates-67930/  
+https://sony.mediaroom.com/2004-03-30-John-Mayer-Summer-Tour-Dates-Announced  
+https://en.wikipedia.org/wiki/Maroon_5#2002%E2%80%932006:_Songs_About_Jane_and_Dusick's_departure   
+https://en.wikipedia.org/wiki/The_Police_Reunion_Tour  
+https://cleverock.com/o-a-r-interview-jerry-depizzo/  
+https://www.billboard.com/music/music-news/now-is-the-time-for-oars-label-jump-70891/  
+https://www.billboard.com/music/music-news/matchbox-twenty-sugar-ray-team-for-tour-72129/  
+https://www.hollywoodreporter.com/tv/tv-news/michelle-branch-defends-roxy-adam-394676/  
+https://www.concertarchives.org/bands/vanessa-carlton?page=1&year=2002  
+https://www.albumoftheyear.org/artist/896-maroon-5/ 
+https://www.billboard.com/artist/maroon-5/  
+
+Billie Eilish
+
+https://www.billboard.com/business/management/billie-eilish-finneas-new-management-1235935319/  
+https://www.hitsdailydouble.com/news/jason-owen-inking-billie-for-management-2025-03-31  
+https://theconversation.com/on-stage-but-out-of-the-spotlight-the-quiet-struggle-of-being-an-opening-act-252350  
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Billie_Eilish   
+https://rateyourmusic.com/artist/billie-eilish  
+https://www.billboard.com/artist/billie-eilish/  
+
+J Balvin
+
+https://www.billboard.com/pro/j-balvin-signs-roc-nation-management/  
+https://www.rocnation.com/music/j-balvin/    
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_J_Balvin  
+https://www.universal-music.de/j-balvin/biografie  
+https://www.billboard.com/artist/j-balvin/  
+
+Eminem
+
+https://en.wikipedia.org/wiki/Paul_Rosenberg_(manager)  
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Eminem  
+https://www.albumoftheyear.org/artist/104-eminem/  
+https://www.billboard.com/artist/eminem/  
+
+Kanye West
+
+https://www.billboard.com/music/rb-hip-hop/kanye-west-manager-john-monopoly-world-tour-ye-live-dates-1235629717/  
+https://rateyourmusic.com/artist/kanye-west  
+https://u2tours.com/tours/opening/kanye-west  
+https://www.sfgate.com/entertainment/article/usher-takes-the-truth-on-u-s-tour-oakland-2744433.php  
+https://en.wikipedia.org/wiki/Truth_Tour    https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Kanye_West  
+https://www.billboard.com/artist/kanye-west/  
+
+Olivia Rodrigo
+
+https://www.hitsdailydouble.com/news/live/the-count-team-o-rod-bruno-s-box-office-harry-s-disco-wassermania-metallica-more-2026-01-20  
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Olivia_Rodrigo  
+https://rateyourmusic.com/artist/olivia-rodrigo#google_vignette  
+https://www.billboard.com/artist/olivia-rodrigo/  
+
+Sia
+
+https://en.wikipedia.org/wiki/Crush_Management    
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Sia  
+https://www.allmusic.com/artist/sia-mn0000753742  
+https://www.billboard.com/artist/sia/  
+
+Dua Lipa
+
+https://www.musicbusinessworldwide.com/dua-lipas-media-and-management-company-radical22-inks-one-of-a-kind-global-admin-deal-with-warner-chappell-music/  
+https://troyesivan.fandom.com/wiki/Suburbia_Tour  
+https://dualipa.fandom.com/wiki/24K_Magic_World_Tour  
+https://en.wikipedia.org/wiki/A_Head_Full_of_Dreams_Tour  
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Dua_Lipa  
+https://rateyourmusic.com/artist/dua-lipa  
+https://www.billboard.com/artist/dua-lipa/  
+
+Kendrick Lamar
+
+https://en.wikipedia.org/wiki/PGLang  
+https://en.wikipedia.org/wiki/Rapture_Tour  
+https://eminem.fandom.com/wiki/Rapture_Tour  
+https://www.billboard.com/music/rb-hip-hop/kanye-west-announces-the-yeezus-tour-5687102/  
+https://www.billboard.com/music/music-news/drake-to-kick-off-2012-club-paradise-tour-on-valentines-day-464750/  
+https://en.wikipedia.org/wiki/List_of_Kendrick_Lamar_live_performances  
+https://www.prnewswire.com/news-releases/wiz-khalifa-and-mac-miller-announce-under-the-influence-of-music-tour-with-special-guests-kendrick-lamar-schoolboy-q-and-chevy-woods-147763785.html  
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Kendrick_Lamar   
+https://www.byte.fm/artists/kendrick-lamar/  
+https://www.billboard.com/artist/kendrick-lamar/  
+
+Sza
+
+https://www.digitalmusicnews.com/2024/12/29/sza-severs-ties-with-longtime-manager-terrence-punch-henderson/  
+https://en.wikipedia.org/wiki/SZA  
+https://www.complex.com/music/a/zach-frydenlund/jhene-aiko-enter-the-void-tour  
+https://en.wikipedia.org/wiki/Ghost_Stories_Tour   https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_SZA  
+https://www.byte.fm/artists/sza/  
+https://www.billboard.com/artist/sza/  
+
+Black Eyed Peas
+
+https://bookingagentinfo.com/celebrity/black-eyed-peas/  
+https://grassrootsmusic.com/  
+https://en.wikipedia.org/wiki/The_Justified_%26_Stripped_Tour  
+https://www.scenepointblank.com/news/tours/2005/06/27/gwen-stefani-black-eyed-peas-tourdates/  
+https://gwen-stefani.fandom.com/wiki/The_Harajuku_Lovers_Tour#Tour_dates  
+https://bep.fandom.com/wiki/Black_Eyed_Peas#2004%E2%80%932008:_Monkey_Business  
+https://www.concertarchives.org/bands/black-eyed-peas--3?page=2&year=2005#concert-table  
+https://u2tours.com/tours/opening/black-eyed-peas  
+https://de.wikipedia.org/wiki/U2_360%C2%B0_Tour  
+https://www.deseret.com/2000/7/18/19518683/rockers-no-doubt-in-top-form/  
+https://nodoubt.fandom.com/wiki/Return_of_Saturn_World_Tour  
+https://www.concertarchives.org/bands/no-doubt?page=1&year=2000#concert-table   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Black_Eyed_Peas  
+https://en.wikipedia.org/wiki/Black_Eyed_Peas  
+https://www.allmusic.com/artist/black-eyed-peas-mn0000091983  
+https://www.billboard.com/artist/the-black-eyed-peas/  
+
+Daddy Yankee
+
+https://en.wikipedia.org/wiki/El_Cartel_Records  
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Daddy_Yankee  
+https://rateyourmusic.com/artist/daddy-yankee  
+https://www.billboard.com/artist/daddy-yankee/  
+
+Harry Styles
+
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Harry_Styles  
+https://rateyourmusic.com/artist/harry-styles  https://www.billboard.com/artist/harry-styles/  
+
+Lana Del Rey
+
+https://www.tap-music.com/management   
+https://en.wikipedia.org/wiki/List_of_Lana_Del_Rey_live_performances     
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Lana_Del_Rey  
+https://www.albumoftheyear.org/artist/1969-lana-del-rey/  
+https://www.billboard.com/artist/lana-del-rey/  
+
+Sean Paul
+
+https://www.duttyrockproductions.com/about-us/   
+https://en.wikipedia.org/wiki/Sean_Paul    
+https://www.imdb.com/de/name/nm1391062/awards/#ev0004793  
+https://www.insomniac.com/music/artists/sean-paul/  
+https://www.billboard.com/artist/sean-paul/  
+
+Beyoncé
+
+https://en.wikipedia.org/wiki/Parkwood_Entertainment   
+https://en.wikipedia.org/wiki/List_of_Beyonc%C3%A9_live_performances    
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Beyonc%C3%A9   
+https://www.imdb.com/de/name/nm0461498/awards/?ref_=nm_awd#ev0004793  
+https://www.albumoftheyear.org/artist/1819-beyonce/  
+https://www.billboard.com/artist/beyonce/  
+
+Zara Larsson
+
+https://www.epicrecords.de/artists/zara-larsson      
+https://en.wikipedia.org/wiki/I_Wish_Tour   
+https://en.wikipedia.org/wiki/The_Formation_World_Tour   
+https://www.omnisoundmagazine.com/review-clean-bandit.html   
+https://en.wikipedia.org/wiki/%C3%B7_Tour   
+https://en.wikipedia.org/wiki/Miss_Possessive_Tour   
+https://en.wikipedia.org/wiki/Zara_Larsson  
+https://www.tiktok.com/@kygomusic/video/7360693638092868907   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Zara_Larsson  
+https://www.allmusic.com/artist/zara-larsson-mn0003105903  
+https://www.billboard.com/artist/zara-larsson/  
+
+Post Malone
+
+https://en.wikipedia.org/wiki/Post_Malone    
+https://en.wikipedia.org/wiki/Purpose_World_Tour   
+https://web.archive.org/web/20240217225756/https://pitchfork.com/news/62551-fetty-wap-announces-tour-with-post-malone/    
+https://en.wikipedia.org/wiki/Future_Hndrxx_Tour   
+https://en.wikipedia.org/wiki/Unlimited_Love_Tour    
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Post_Malone  
+https://www.albumoftheyear.org/artist/19559-post-malone/  
+https://www.billboard.com/artist/post-malone/  
+
+Sabrina Carpenter
+
+https://en.wikipedia.org/wiki/Sabrina_Carpenter   
+https://en.wikipedia.org/wiki/Dangerous_Woman_Tour   
+https://en.wikipedia.org/wiki/The_Eras_Tour   
+https://sabrinacarpenter.fandom.com/wiki/Middle_of_the_Night_Tour  
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Sabrina_Carpenter
+https://rateyourmusic.com/artist/sabrina-carpenter  
+https://www.billboard.com/artist/sabrina-carpenter/   
+
+Tame Impala
+
+https://en.wikipedia.org/wiki/Tame_Impala   
+https://www.last.fm/event/755513+You+Am+I+at+The+Zoo+on+24+October+2008   
+https://www.radioq.de/adw/tame-impala-the-slow-rush/   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Tame_Impala  
+https://rateyourmusic.com/artist/tame-impala  
+https://www.billboard.com/artist/tame-impala/  
+
+Travis Scott
+
+https://en.wikipedia.org/wiki/Travis_Scott   
+https://en.wikipedia.org/wiki/The_Yeezus_Tour   
+https://hiphopwired.com/280954/juicy-j-never-sober-tour-travis-scott-project-pat-dates/   
+https://www.hotnewhiphop.com/19775-juicy-j-announces-never-sober-tour-with-travis-scott-update-schedule-announced-news   
+https://en.wikipedia.org/wiki/The_Madness_Fall_Tour   
+https://en.wikipedia.org/wiki/Anti_World_Tour   
+https://en.wikipedia.org/wiki/The_Damn_Tour   
+https://en.wikipedia.org/wiki/Travis_Scott#Awards_and_nominations  
+https://www.albumoftheyear.org/artist/8195-travis-scott/  
+https://www.billboard.com/artist/travis-scott/  
+
+Chris Brown
+
+https://en.wikipedia.org/wiki/Chris_Brown   
+https://www.rcarecords.co.uk/artists/chris-brown   
+https://en.wikipedia.org/wiki/The_Beyonc%C3%A9_Experience   
+https://en.wikipedia.org/wiki/Good_Girl_Gone_Bad_Tour   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Chris_Brown   
+https://rateyourmusic.com/artist/chris-brown  
+https://www.billboard.com/artist/chris-brown/  
+
+Miley Cyrus
+
+https://www.rollingstone.de/miley-cyrus-wechselt-zu-atlantic-records-3173405/   
+https://en.wikipedia.org/wiki/The_Party's_Just_Begun_Tour   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Miley_Cyrus  
+https://rateyourmusic.com/artist/miley-cyrus   
+https://www.billboard.com/artist/miley-cyrus/  
+
+Justin Timberlake
+
+https://en.wikipedia.org/wiki/Justin_Timberlake   
+https://www.sonymusic.de/artist/justin-timberlake/   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Justin_Timberlake
+https://rateyourmusic.com/artist/justin-timberlake  
+https://www.billboard.com/artist/justin-timberlake/  
+
+Sombr
+
+https://en.wikipedia.org/wiki/Sombr   
+https://www.melodicmag.com/news/daniel-seavey-announces-debut-album-second-wind-and-2025-world-tour/   
+https://www.melodicmag.com/news/nessa-barrett-follows-up-the-release-of-her-newest-album-aftercare-with-a-world-tour/   
+https://www.imdb.com/de/name/nm17236992/awards/  
+https://rateyourmusic.com/artist/sombr   
+https://www.billboard.com/artist/sombr/  
+
+Dominic Fike
+
+https://en.wikipedia.org/wiki/Deadbeat_Tour   
+https://en.wikipedia.org/wiki/Dominic_Fike  
+https://rateyourmusic.com/artist/dominic-fike  
+https://www.billboard.com/artist/dominic-fike/  
+
+Madonna
+
+https://musikwoche.de/recorded-publishing/madonna-kehrt-zu-warner-records-zurueck-001671c99e54913f3ccca59c90d93b86/   
+https://en.wikipedia.org/wiki/Madonna   
+https://en.wikipedia.org/wiki/List_of_Madonna_concerts   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Madonna  
+https://rateyourmusic.com/artist/madonna  
+https://www.billboard.com/artist/madonna/    
+
+Burna Boy
+
+https://en.wikipedia.org/wiki/Burna_Boy   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Burna_Boy  
+https://www.gdp.fr/en/artistes/burna-boy   
+https://www.billboard.com/artist/burna-boy/  
+
+Linkin Park
+
+https://en.wikipedia.org/wiki/Linkin_Park   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Linkin_Park  
+https://rateyourmusic.com/artist/linkin-park  
+https://www.billboard.com/artist/linkin-park/  
+
+Shawn Mendes
+
+https://en.wikipedia.org/wiki/The_1989_World_Tour   
+https://en.wikipedia.org/wiki/Shawn_Mendes   
+https://fifthharmony.fandom.com/wiki/Austin_Mahone:_Live_on_Tour#Tour_Dates  
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Shawn_Mendes  
+https://rateyourmusic.com/artist/shawn-mendes  
+https://www.billboard.com/artist/shawn-mendes/  
+
+Sam Smith
+
+https://en.wikipedia.org/wiki/Sam_Smith   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Sam_Smith  
+https://rateyourmusic.com/artist/sam-smith  
+https://www.billboard.com/artist/sam-smith/  
+
+Adele
+
+https://en.wikipedia.org/wiki/Adele   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Adele  
+https://www.radiomonster.fm/interpret/adele/  
+https://de.wikipedia.org/wiki/Adele_(S%C3%A4ngerin)  
+https://www.billboard.com/artist/adele/  
+
+Arijit Singh
+
+https://en.wikipedia.org/wiki/Arijit_Singh  
+https://rock-atlas.com/charts/artists/arijit-singh/  
+
+Khalid
+
+https://en.wikipedia.org/wiki/Khalid_(singer)   
+https://www.xxlmag.com/travis-scott-to-announce-birds-eye-view-tour/   
+https://en.wikipedia.org/wiki/Melodrama_World_Tour   
+https://en.wikipedia.org/wiki/%2B%E2%88%92%3D%C3%B7%C3%97_Tour   
+https://en.wikipedia.org/wiki/Khalid_(singer)#Awards_and_nominations  
+https://www.allmusic.com/artist/khalid-mn0000095880  
+https://www.billboard.com/artist/khalid/  
+
+Doja Cat
+
+https://en.wikipedia.org/wiki/Doja_Cat   
+https://dojacat.fandom.com/wiki/Vibes_Tour   
+https://dojacat.fandom.com/wiki/Good_as_Hell_Tour   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Doja_Cat  
+https://rateyourmusic.com/artist/doja-cat  
+https://www.billboard.com/artist/doja-cat/  
+
+Future
+
+https://en.wikipedia.org/wiki/Future_(rapper)   
+https://en.wikipedia.org/wiki/Would_You_Like_a_Tour%3F   
+https://www.vibe.com/music/music-news/lil-wayne-reveals-americas-most-wanted-tour-dates-ti-future-and-french-montana-147369/   
+https://consequence.net/2015/04/drake-announces-the-jungle-tour/    
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Future  
+https://rateyourmusic.com/artist/future-1  
+https://www.billboard.com/artist/future/  
+
+Halsey
+
+https://en.wikipedia.org/wiki/Halsey_(singer)    
+https://en.wikipedia.org/wiki/Smoke_+_Mirrors_Tour   
+https://en.wikipedia.org/wiki/The_Madness_Fall_Tour   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Halsey  
+https://www.albumoftheyear.org/artist/15072-halsey/  
+https://www.billboard.com/artist/halsey/  
+
+Marshmello
+
+https://en.wikipedia.org/wiki/Marshmello   
+https://www.imdb.com/de/name/nm9379727/awards/?ref_=nm_awd#ev0003172   
+https://rateyourmusic.com/artist/marshmello-1  https://www.billboard.com/artist/marshmello/  
+Imagine Dragons
+
+https://en.wikipedia.org/wiki/Imagine_Dragons   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Imagine_Dragons  
+https://rateyourmusic.com/artist/imagine-dragons  
+https://www.billboard.com/artist/imagine-dragons/   
+
+Jennifer Lopez
+
+https://en.wikipedia.org/wiki/Jennifer_Lopez   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Jennifer_Lopez  
+https://rateyourmusic.com/artist/jennifer-lopez#google_vignette  
+https://www.billboard.com/artist/jennifer-lopez/  
+
+Karol G
+
+https://en.wikipedia.org/wiki/Karol_G   
+https://concerts.fandom.com/wiki/Diosa_de_la_Noche_Tour   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Karol_G  
+https://rateyourmusic.com/artist/karol-g  
+https://www.billboard.com/artist/karol-g/  
+
+Elton John
+
+https://en.wikipedia.org/wiki/List_of_concert_tours_by_Elton_John   
+https://en.wikipedia.org/wiki/Elton_John   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Elton_John  
+https://rateyourmusic.com/artist/elton-john  
+https://www.billboard.com/artist/elton-john/  
+
+Arctic Monkeys
+
+https://en.wikipedia.org/wiki/Arctic_Monkeys   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Arctic_Monkeys  
+https://rateyourmusic.com/artist/arctic-monkeys  
+https://www.billboard.com/artist/arctic-monkeys/  
+
+Ellie Goulding
+
+https://en.wikipedia.org/wiki/Ellie_Goulding   
+https://en.wikipedia.org/wiki/California_Dreams_Tour   
+https://en.wikipedia.org/wiki/The_Moonshine_Jungle_Tour   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Ellie_Goulding  
+https://rateyourmusic.com/artist/ellie-goulding  
+https://www.billboard.com/artist/ellie-goulding/  
+
+Shreya Ghoshal
+
+https://en.wikipedia.org/wiki/Shreya_Ghoshal  
+https://rateyourmusic.com/artist/shreya-ghoshal  
+
+Olivia Dean
+
+https://en.wikipedia.org/wiki/Olivia_Dean   
+https://en.wikipedia.org/wiki/People_Watching_Tour   
+https://en.wikipedia.org/wiki/Short_n'_Sweet_Tour  
+https://www.albumoftheyear.org/artist/69963-olivia-dean/   
+https://www.billboard.com/artist/olivia-dean/  
+
+Rauw Alejandro
+
+https://en.wikipedia.org/wiki/Rauw_Alejandro   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Rauw_Alejandro  
+https://www.allmusic.com/artist/rauw-alejandro-mn0003799664  
+https://www.billboard.com/artist/rauw-alejandro/  
+
+Queen
+
+https://en.wikipedia.org/wiki/List_of_Queen_concert_tours   
+https://en.wikipedia.org/wiki/Queen_(band)   
+https://www.imdb.com/de/name/nm1277102/awards/#ev0003172   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Queen  
+https://rateyourmusic.com/artist/queen  
+https://www.billboard.com/artist/queen/  
+
+Fleetwood Mac
+
+https://de.wikipedia.org/wiki/Fleetwood_Mac  
+https://en.wikipedia.org/wiki/Fleetwood_Mac  
+https://rateyourmusic.com/artist/fleetwood-mac  
+https://www.billboard.com/artist/fleetwood-mac/  
+
+Ozuna
+
+https://de.wikipedia.org/wiki/Ozuna   
+https://www.latinolife.co.uk/articles/ozuna-odisea   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Ozuna  
+https://laut.de/Ozuna  
+https://www.billboard.com/artist/ozuna/  
+
+The Chainsmokers
+
+https://de.wikipedia.org/wiki/The_Chainsmokers   
+https://concertful.com/event/250260   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_the_Chainsmokers  
+https://rateyourmusic.com/artist/the-chainsmokers  
+https://www.billboard.com/artist/the-chainsmokers/   
+
+Alicia Keys
+
+https://www.aliciakeys.com/   
+https://en.wikipedia.org/wiki/Now_Tour_(Maxwell)   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Alicia_Keys  
+https://www.albumoftheyear.org/artist/830-alicia-keys/  
+https://www.billboard.com/artist/alicia-keys/  
+
+Pritam
+
+https://en.wikipedia.org/wiki/Pritam  
+https://rateyourmusic.com/artist/pritam  
+https://www.billboard.com/artist/pritam/  
+
+DJ Snake
+
+https://de.wikipedia.org/wiki/DJ_Snake   
+https://www.concertarchives.org/bands/dj-snake?date=past   
+https://clubglow.com/10-facts-about-dj-snake/   
+https://en.wikipedia.org/wiki/DJ_Snake   
+https://www.imdb.com/de/name/nm6099704/awards/#ev0004793  
+https://rateyourmusic.com/artist/dj-snake  
+https://www.billboard.com/artist/dj-snake/  
+
+Ne Yo
+
+https://en.wikipedia.org/wiki/Doll_Domination_Tour  
+https://www.revolt.tv/article/2020-04-07/78489/tour-tales-ronnie-stephenson-t
+alks-working-with-ne-yo-jay-z-tlc-cardi-b-and-more   
+https://www.allmusic.com/artist/ne-yo-mn0000846634  
+https://en.wikipedia.org/wiki/As_I_Am_Tour    
+https://www.imdb.com/de/name/nm1666212/awards/#ev0003172  
+https://www.billboard.com/artist/ne-yo/  
+
+JENNIE
+
+https://de.wikipedia.org/wiki/Jennie_Kim   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Jennie  
+https://rateyourmusic.com/artist/jennie-1  
+https://www.billboard.com/artist/jennie/  
+
+Maluma
+
+https://en.wikipedia.org/wiki/Maluma   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Maluma  
+https://rateyourmusic.com/artist/maluma  
+https://www.billboard.com/artist/maluma/  
+
+One Republic
+
+https://en.wikipedia.org/wiki/It_Won%27t_Be_Soon_Before_Long_Tour  
+https://en.wikipedia.org/wiki/Down_the_Rabbit_Hole_Live   
+https://en.wikipedia.org/wiki/The_Joshua_Tree_Tours_2017_and_2019   
+https://en.wikipedia.org/wiki/The_Circus_Live_%E2%80%93_Summer_2026   
+https://u2tours.com/tours/opening/onerepublic   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_OneRepublic  
+https://www.allmusic.com/artist/onerepublic-mn0000656541  
+https://www.billboard.com/artist/onerepublic/  
+
+Camila Cabello
+
+https://de.wikipedia.org/wiki/Camila_Cabello  
+https://camilacabello.fandom.com/wiki/24K_Magic_World_Tour   
+https://en.wikipedia.org/wiki/Reputation_Stadium_Tour   
+https://en.wikipedia.org/wiki/Music_of_the_Spheres_World_Tour   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Camila_Cabello  
+https://www.albumoftheyear.org/artist/26991-camila-cabello/  
+https://www.billboard.com/artist/camila-cabello/  
+
+Britney Spears
+
+https://en.wikipedia.org/wiki/NSYNC_in_Concert   
+https://de.wikipedia.org/wiki/Britney_Spears   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Britney_Spears  
+https://www.albumoftheyear.org/artist/886-britney-spears/  
+https://www.billboard.com/artist/britney-spears/  
+
+Charlie Puth
+
+https://shawnmendes.fandom.com/wiki/Illuminate_World_Tour   
+https://en.wikipedia.org/wiki/MTrain_Tour    
+https://en.wikipedia.org/wiki/Charlie_Puth#Awards_and_nominations  
+https://www.allmusic.com/artist/charlie-puth-mn0003345212  
+https://www.billboard.com/artist/charlie-puth/  
+
+Don Omar
+
+https://en.wikipedia.org/wiki/The_Kingdom_Tour   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Don_Omar  
+https://en.wikipedia.org/wiki/Don_Omar  
+https://www.billboard.com/artist/don-omar/  
+
+Usher
+
+https://de.wikipedia.org/wiki/The_Velvet_Rope_Tour  
+https://en.wikipedia.org/wiki/Share_My_World_Tour   
+https://concerts.fandom.com/wiki/Jay-Z   
+https://en.wikipedia.org/wiki/List_of_Usher_live_performances    
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Usher  
+https://rateyourmusic.com/artist/usher  
+https://www.billboard.com/artist/usher/  
+
+A.R. Rahman
+
+https://open.spotify.com/intl-de/artist/1mYsTxnqsietFxj1OgoGbG  
+https://rateyourmusic.com/artist/a_r-rahman  
+https://www.billboard.com/artist/a-r-rahman/  
+
+Jay Z
+
+https://de.wikipedia.org/wiki/Jay-Z  
+https://de.wikipedia.org/wiki/No_Way_Out_(Album)   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Jay-Z  
+https://www.albumoftheyear.org/artist/579-jay-z/  
+https://www.billboard.com/artist/jay-z/     
+
+Red Hot Chili Peppers
+
+https://de.wikipedia.org/wiki/Red_Hot_Chili_Peppers  
+https://laut.de/Red-Hot-Chili-Peppers  
+https://rhcptourhistoryblog.wordpress.com/  
+https://variety.com/1994/music/reviews/rolling-stones-red-hot-chili-peppers-buddy-guy-1200438894/   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Red_Hot_Chili_Peppers  
+https://rateyourmusic.com/artist/red-hot-chili-peppers  
+https://www.billboard.com/artist/red-hot-chili-peppers/  
+Nicki Minaj
+https://de.wikipedia.org/wiki/Nicki_Minaj  
+https://de.wikipedia.org/wiki/Femme_Fatale_Tour   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Nicki_Minaj  
+https://www.allmusic.com/artist/nicki-minaj-mn0001013175  
+https://www.billboard.com/artist/nicki-minaj/  
+
+Fuerza Regida
+
+https://de.wikipedia.org/wiki/Fuerza_Regida  
+https://www.concertarchives.org/concerts/fuerza-regida-299414a2-902d-4b81-9c0e-d94fad5ac9a2 https://en.wikipedia.org/wiki/Fuerza_Regida#Awards_and_nominations   
+https://www.allmusic.com/artist/fuerza-regida-mn0003830565  
+https://www.billboard.com/artist/fuerza-regida/  
+
+Alex Warren
+
+https://de.wikipedia.org/wiki/Alex_Warren   
+https://en.wikipedia.org/wiki/Alex_Warren#Awards_and_nominations  
+https://www.allmusic.com/artist/alex-warren-mn0001014965  
+https://www.billboard.com/artist/alex-warren/  
+
+One Direction
+
+https://en.wikipedia.org/wiki/Better_with_U_Tour  
+https://www.freezepage.com/1368939975KKRDSVKFGQ?url=http://www.mtv.com/news/articles/1678972/big-time-rush-one-direction-tour.jhtml   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_One_Direction  
+https://rateyourmusic.com/artist/one-direction  
+https://www.billboard.com/artist/one-direction/  
+
+Peso Pluma
+
+https://de.wikipedia.org/wiki/Peso_Pluma   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Peso_Pluma  
+https://www.kulturaustausch.de/en/issues/mexico/the-peso-pluma-phenomenon/  
+https://www.billboard.com/artist/peso-pluma/  
+
+Farruko
+
+https://de.wikipedia.org/wiki/Farruko  
+https://en.wikipedia.org/wiki/Prestige_World_Tour   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Farruko  
+https://discotropics.com/en/hall-of-fame/farruko/  
+https://www.billboard.com/artist/farruko/     
+
+Lil Wayne
+
+https://de.wikipedia.org/wiki/Lil_Wayne   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Lil_Wayne  
+https://rateyourmusic.com/artist/lil-wayne  
+https://www.billboard.com/artist/lil-wayne/  
+
+Kesha
+
+https://redlightmanagement.com/artists/kesha/  
+https://de.wikipedia.org/wiki/Kesha  
+https://de.wikipedia.org/wiki/Last_Girl_on_Earth_Tour   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Kesha  
+https://rateyourmusic.com/artist/kesha  
+https://www.billboard.com/artist/kesha/  
+
+Diplo
+
+https://de.wikipedia.org/wiki/Wesley_Pentz   
+https://www.imdb.com/de/name/nm3276191/awards/#ev0003172  
+https://www.allmusic.com/artist/diplo-mn0000793225  
+https://www.billboard.com/artist/diplo/  
+
+The Neighbourhood
+
+https://de.wikipedia.org/wiki/The_Neighbourhood  
+https://www.songkick.com/artists/283731-paul-banks  
+https://rateyourmusic.com/artist/the-neighbourhood-1  
+https://www.billboard.com/artist/the-neighbourhood/  
+
+Flo Rida
+
+https://de.wikipedia.org/wiki/Flo_Rida  
+https://www.fan-lexikon.de/musik/flo-rida/  
+https://www.fan-lexikon.de/musik/news/flo-rida-gar-nicht-nervoes.74119.html   
+https://en.wikipedia.org/wiki/Flo_Rida#Awards_and_nominations  
+https://rateyourmusic.com/artist/flo-rida  
+https://www.billboard.com/artist/flo-rida/  
+
+The Kid LAROI
+
+https://musicfeeds.com.au/news/juice-wrld-announces-2019-australian-tour-dates/  
+https://de.wikipedia.org/wiki/The_Kid_Laroi   https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_the_Kid_Laroi  
+https://www.allmusic.com/artist/the-kid-laroi-mn0003905638   https://www.billboard.com/artist/the-kid-laroi/  
+
+Wiz Khalifa
+
+https://de.wikipedia.org/wiki/Wiz_Khalifa   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Wiz_Khalifa  
+https://www.albumoftheyear.org/artist/1546-wiz-khalifa/  
+https://www.billboard.com/artist/wiz-khalifa/  
+
+RAYE
+
+https://en.wikipedia.org/wiki/Raye  
+https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/taylor-swift-confirms-raye-suki-29681135	 
+https://raye.fandom.com/wiki/SOS_Tour  
+https://raye.fandom.com/wiki/Broken_by_Desire_to_Be_Heavenly_Sent_Tour   https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Raye   
+https://www.albumoftheyear.org/artist/27376-raye/  
+https://www.billboard.com/artist/raye/   
+
+50 cent
+
+https://en.wikipedia.org/wiki/50_Cent   
+https://www.imdb.com/de/name/nm1265067/awards/#ev0004793   
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_50_Cent  
+https://www.albumoftheyear.org/artist/684-50-cent/  
+https://www.billboard.com/artist/50-cent/  
+
+Don Toliver
+
+https://de.wikipedia.org/wiki/Don_Toliver  
+https://www.allmusic.com/artist/don-toliver-mn0003746917  
+https://www.billboard.com/artist/don-toliver/  
+
+Radiohead
+
+https://de.wikipedia.org/wiki/Radiohead  
+https://en.wikipedia.org/wiki/List_of_Radiohead_live_performances  
+https://the-radiohead-almanac.fandom.com/wiki/1993_live  
+https://www.oneofthethree.com/2016/09/06/radiohead/  
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Radiohead#MTV_Video_Music_Awards  
+https://rateyourmusic.com/artist/radiohead  
+https://www.billboard.com/artist/radiohead/  
+
+Puff Daddy
+
+https://rateyourmusic.com/artist/diddy-1  
+https://en.wikipedia.org/wiki/Sean_Combs#Awards_and_nominations  
+https://www.billboard.com/artist/diddy/  
+
+Fugees
+
+https://rateyourmusic.com/artist/fugees  
+https://www.imdb.com/de/name/nm2131536/awards/  
+https://www.billboard.com/artist/fugees/  
+
+Legado 7
+
+https://www.allmusic.com/artist/legado-7-mn0003629409  
+https://www.billboard.com/artist/legado-7/  
+
+Big Time Rush
+
+https://www.allmusic.com/artist/big-time-rush-mn0002534053  
+https://en.wikipedia.org/wiki/Big_Time_Rush_(group)#Awards_and_nominations  
+https://www.billboard.com/artist/big-time-rush/  
+
+Paul Banks
+
+https://rateyourmusic.com/artist/paul-banks-2  
+https://elpee.jp/artist/Paul%20Banks/#google_vignette  
+
+2 Live Crew
+
+https://rateyourmusic.com/artist/2_live_crew  
+https://www.allmusic.com/artist/the-2-live-crew-mn0000027116  
+https://elpee.jp/artist/The%202%20Live%20Crew/  
+
+Juice WRLD
+
+https://rateyourmusic.com/artist/juice-wrld  
+https://en.wikipedia.org/wiki/Juice_Wrld#Awards_and_nominations  
+https://en.wikipedia.org/wiki/2019_MTV_Europe_Music_Awards  
+https://www.billboard.com/artist/juice-wrld/  
+
+U-God (Wu-Tang Clan)
+
+https://codamusic.me/artists/u-god/  
+https://www.albumoftheyear.org/artist/4198-u-god/  
+https://www.billboard.com/artist/u-god/   
+
+Lewis Capaldi
+
+https://www.allmusic.com/artist/lewis-capaldi-mn0003640168  
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Lewis_Capaldi  
+https://www.billboard.com/artist/lewis-capaldi/  
+
+Kali Uchis
+
+https://www.albumoftheyear.org/artist/11508-kali-uchis/  
+https://www.elle.com.au/culture/entertainment/mtv-vmas-nominees-winners-2026/  
+https://www.billboard.com/artist/kali-uchis/  
+
+Rita Ora
+
+https://rateyourmusic.com/artist/rita-ora  https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Rita_Ora#M  
+https://www.billboard.com/artist/rita-ora/  
+
+Jess Glynne
+
+https://www.allmusic.com/artist/jess-glynne-mn0003173810  
+https://www.imdb.com/de/name/nm6489673/awards/  
+https://www.billboard.com/artist/jess-glynne/  
+
+James
+
+https://rateyourmusic.com/artist/james  
+https://www.billboard.com/artist/james/  
+
+Ned's Atomic Dustbin
+
+https://www.allmusic.com/artist/neds-atomic-dustbin-mn0000324646  
+https://elpee.jp/artist/Ned%27s%20Atomic%20Dustbin/  
+
+PJ Harvey
+
+https://www.allmusic.com/artist/pj-harvey-mn0000000335  
+https://www.imdb.com/de/name/nm0367667/awards/  
+https://elpee.jp/artist/PJ%20Harvey/  
+
+R.E.M
+
+https://rateyourmusic.com/artist/r_e_m  
+https://www.imdb.com/de/name/nm1032121/awards/  
+https://www.billboard.com/artist/r-e-m/  
+
+Gwen Stefani
+
+https://en.wikipedia.org/wiki/Gwen_Stefani  
+https://www.allmusic.com/artist/gwen-stefani-mn0000546214  
+https://www.imdb.com/de/name/nm0005461/awards/  
+https://www.billboard.com/artist/gwen-stefani/  
+
+Rascal Flatts
+
+https://en.wikipedia.org/wiki/Rascal_Flatts  
+https://www.allmusic.com/artist/rascal-flatts-mn0000868174  
+https://www.billboard.com/artist/rascal-flatts/  
+
+George Strait
+
+https://en.wikipedia.org/wiki/George_Strait  
+https://www.allmusic.com/artist/george-strait-mn0000944084  
+https://www.billboard.com/artist/george-strait/  
+
+Brad Paisley
+
+https://en.wikipedia.org/wiki/Brad_Paisley  
+https://www.allmusic.com/artist/brad-paisley-mn0000610880  
+https://en.wikipedia.org/wiki/MTV_Video_Music_Award_for_Best_Country  
+https://www.billboard.com/artist/brad-paisley/  
+
+Tim McGraw
+
+https://en.wikipedia.org/wiki/Tim_McGraw  
+https://www.allmusic.com/artist/tim-mcgraw-mn0000592954  
+https://www.billboard.com/artist/tim-mcgraw/  
+
+Keith Urban
+
+https://en.wikipedia.org/wiki/Keith_Urban  
+https://www.allmusic.com/artist/keith-urban-mn0000081619  
+https://en.wikipedia.org/wiki/MTV_Video_Music_Award_for_Best_Country  
+https://www.billboard.com/artist/keith-urban/  
+
+New Kids on the Block
+
+https://en.wikipedia.org/wiki/New_Kids_on_the_Block  
+https://www.allmusic.com/artist/new-kids-on-the-block-mn0000390477   
+https://en.wikipedia.org/wiki/1989_MTV_Video_Music_Awards  
+https://www.billboard.com/artist/new-kids-on-the-block/  
+
+The Pussycat Dolls
+
+https://en.wikipedia.org/wiki/The_Pussycat_Dolls  
+https://rateyourmusic.com/artist/the-pussycat-dolls  
+https://www.imdb.com/de/name/nm1799541/awards/  
+https://www.billboard.com/artist/the-pussycat-dolls/  
+
+Take That
+
+https://www.allmusic.com/artist/take-that-mn0000159433  
+https://www.imdb.com/de/name/nm2168360/awards/  
+https://www.billboard.com/artist/take-that/  
+
+Muse
+
+https://en.wikipedia.org/wiki/Muse_(band)  
+https://www.allmusic.com/artist/muse-mn0000514563  
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Muse  
+https://www.billboard.com/artist/muse/  
+
+No Doubt
+
+https://en.wikipedia.org/wiki/No_Doubt  
+https://rateyourmusic.com/artist/no-doubt  
+https://www.imdb.com/de/name/nm1202490/awards/  
+https://www.billboard.com/artist/no-doubt/  
+
+Snow Patrol
+
+https://en.wikipedia.org/wiki/Snow_Patrol  
+https://www.allmusic.com/artist/snow-patrol-mn0000038321  
+https://www.imdb.com/de/name/nm0811380/awards/  
+https://www.billboard.com/artist/snow-patrol/  
+
+Groove Armada
+
+https://en.wikipedia.org/wiki/Groove_Armada  
+https://rateyourmusic.com/artist/groove-armada  
+https://www.billboard.com/artist/groove-armada/  
+
+Faithless
+
+https://en.wikipedia.org/wiki/Faithless  
+https://rateyourmusic.com/artist/faithless  
+https://www.imdb.com/de/name/nm1929617/awards/  
+https://www.billboard.com/artist/faithless/  
+
+John Mayer
+
+https://en.wikipedia.org/wiki/John_Mayer  
+https://www.allmusic.com/artist/john-mayer-mn0000239827  
+https://www.imdb.com/de/name/nm1243604/awards/  
+https://www.billboard.com/artist/john-mayer/  
+
+Sheryl Crow
+
+https://en.wikipedia.org/wiki/Sheryl_Crow  
+https://rateyourmusic.com/artist/sheryl-crow  
+https://www.imdb.com/de/name/nm0002028/awards/  
+https://www.billboard.com/artist/sheryl-crow/  
+
+Lenny Kravitz
+
+https://en.wikipedia.org/wiki/Lenny_Kravitz  
+https://rateyourmusic.com/artist/lenny-kravitz  
+https://www.imdb.com/de/name/nm0005107/awards/  
+https://www.billboard.com/artist/lenny-kravitz/  
+
+The Police
+
+https://en.wikipedia.org/wiki/The_Police  
+https://rateyourmusic.com/artist/the-police  
+https://www.imdb.com/de/name/nm1932067/awards/  
+https://www.billboard.com/artist/the-police/  
+
+O.A.R. (Of A Revolution)
+
+https://en.wikipedia.org/wiki/O.A.R.  
+https://rateyourmusic.com/artist/o_a_r  
+https://www.billboard.com/artist/o-a-r/  
+
+Matchbox Twenty
+
+https://en.wikipedia.org/wiki/Matchbox_Twenty  
+https://rateyourmusic.com/artist/matchbox-twenty  
+https://www.imdb.com/de/name/nm1855510/awards/  
+https://www.billboard.com/artist/matchbox-twenty/  
+
+Michelle Branch
+
+https://en.wikipedia.org/wiki/Michelle_Branch  
+https://rateyourmusic.com/artist/michelle-branch  
+https://www.imdb.com/de/name/nm1163535/awards/  
+https://www.billboard.com/artist/michelle-branch/  
+
+Vanessa Carlton
+
+https://en.wikipedia.org/wiki/Vanessa_Carlton  
+https://rateyourmusic.com/artist/vanessa-carlton  
+https://www.billboard.com/artist/vanessa-carlton/  
+
+Florence + the Machine
+
+https://en.wikipedia.org/wiki/Florence_and_the_Machine  
+https://rateyourmusic.com/artist/florence-the-machine  
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Florence_and_the_Machine   
+https://www.billboard.com/artist/florence-the-machine/  
+
+U2
+
+https://rateyourmusic.com/artist/u2  
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_U2  
+https://www.billboard.com/artist/u2/  
+
+Troye Sivan
+
+https://en.wikipedia.org/wiki/Troye_Sivan  
+https://rateyourmusic.com/artist/troye-sivan  
+https://www.imdb.com/de/name/nm2931989/awards/  
+https://www.billboard.com/artist/troye-sivan/  
+
+Mac Miller
+
+https://en.wikipedia.org/wiki/Mac_Miller  
+https://rateyourmusic.com/artist/mac-miller  
+https://en.wikipedia.org/wiki/Mac_Miller#Awards_and_nominations  
+https://www.billboard.com/artist/mac-miller/  
+
+Little Dragon
+
+https://en.wikipedia.org/wiki/Little_Dragon  
+https://rateyourmusic.com/artist/little-dragon  
+https://elpee.jp/artist/Little%20Dragon/  
+
+Jhene Aiko
+
+https://en.wikipedia.org/wiki/Jhen%C3%A9_Aiko  
+https://rateyourmusic.com/artist/jhene-aiko  
+https://www.billboard.com/artist/jhene-aiko/  
+
+Jessie J
+
+https://en.wikipedia.org/wiki/Jessie_J  
+https://www.allmusic.com/artist/jessie-j-mn0002595668  
+https://www.imdb.com/de/name/nm3697476/awards/  
+https://www.billboard.com/artist/jessie-j/  
+
+Christina Aguilera
+
+https://en.wikipedia.org/wiki/Christina_Aguilera  
+https://www.allmusic.com/artist/christina-aguilera-mn0000780258  
+https://www.imdb.com/de/name/nm0004694/awards/#ev0003172  
+https://www.billboard.com/artist/christina-aguilera/  
+
+Cher Lloyd
+
+https://en.wikipedia.org/wiki/Cher_Lloyd  
+https://www.albumoftheyear.org/artist/6742-cher-lloyd/  
+https://en.wikipedia.org/wiki/2013_MTV_Europe_Music_Awards  
+https://elpee.jp/artist/Cher%20Lloyd/  
+
+Clean Bandit
+
+https://en.wikipedia.org/wiki/Clean_Bandit  
+https://rateyourmusic.com/artist/clean-bandit  
+https://www.imdb.com/de/name/nm6492489/awards/  
+https://www.billboard.com/artist/clean-bandit/  
+
+Tate McRae
+
+https://www.allmusic.com/artist/tate-mcrae-mn0003902427  
+https://www.imdb.com/de/name/nm5950715/awards/  
+https://www.billboard.com/artist/tate-mcrae/  
+
+Kygo
+
+https://rateyourmusic.com/artist/kygo  
+https://www.imdb.com/de/name/nm7059998/awards/  
+https://www.billboard.com/artist/kygo/  
+
+Fetty Wap
+
+https://www.albumoftheyear.org/artist/17007-fetty-wap/  
+https://www.imdb.com/de/name/nm7261985/awards/   
+https://www.billboard.com/artist/fetty-wap/  
+
+The Vamps
+
+https://en.wikipedia.org/wiki/The_Vamps_(British_band)  
+https://www.allmusic.com/artist/the-vamps-mn0003163663  
+https://www.billboard.com/artist/the-vamps/    
+
+You Am I
+
+https://en.wikipedia.org/wiki/You_Am_I  
+https://www.allmusic.com/artist/you-am-i-mn0000691965  
+
+The Black Keys
+
+https://www.allmusic.com/artist/the-black-keys-mn0000755918  
+https://www.imdb.com/de/name/nm2370642/awards/  
+https://www.billboard.com/artist/the-black-keys/  
+
+Yeasayer
+
+https://en.wikipedia.org/wiki/Yeasayer  
+https://www.allmusic.com/artist/yeasayer-mn0000643755  
+https://www.billboard.com/artist/yeasayer/  
+
+MGMT
+
+https://en.wikipedia.org/wiki/MGMT  
+https://rateyourmusic.com/artist/mgmt  
+https://www.imdb.com/de/name/nm2889228/awards/  
+https://www.billboard.com/artist/mgmt/  
+
+Juicy J
+
+https://en.wikipedia.org/wiki/Juicy_J  
+https://rateyourmusic.com/artist/juicy-j  
+https://www.imdb.com/de/name/nm1435812/awards/  
+https://www.billboard.com/artist/juicy-j/  
+
+The Cheetah Girls
+
+https://en.wikipedia.org/wiki/The_Cheetah_Girls_(group)  
+https://rateyourmusic.com/artist/the-cheetah-girls  
+https://elpee.jp/artist/The%20Cheetah%20Girls/  
+
+Daniel Seavey
+
+https://www.allmusic.com/artist/daniel-seavey-mn0003384139  
+
+Nessa Barrett
+
+https://rateyourmusic.com/artist/nessa-barrett  
+https://www.imdb.com/de/name/nm11422850/awards/  
+https://elpee.jp/artist/Nessa%20Barrett/  
+
+SX-10
+
+https://www.allmusic.com/artist/sx10-mn0000238024  
+
+System of a Down
+
+https://rateyourmusic.com/artist/system-of-a-down  
+https://www.imdb.com/de/name/nm1500632/awards/  
+https://www.billboard.com/artist/system-of-a-down/  
+
+Austin Mahone
+
+https://www.allmusic.com/artist/austin-mahone-mn0002994215  
+https://www.imdb.com/de/name/nm5129396/awards/  
+https://www.billboard.com/artist/austin-mahone/  
+
+Jack Penate
+
+https://www.allmusic.com/artist/jack-pe%C3%B1ate-mn0000666344  
+https://www.billboard.com/artist/jack-penate/  
+
+Lorde
+
+https://rateyourmusic.com/artist/lorde  
+https://www.imdb.com/de/name/nm5941025/awards/     
+https://www.billboard.com/artist/lorde/  
+
+Theophilus London
+
+https://rateyourmusic.com/artist/theophilus-london  
+https://en.wikipedia.org/wiki/2011_MTV_Europe_Music_Awards   
+https://www.billboard.com/artist/theophilus-london/  
+
+Lizzo
+
+https://rateyourmusic.com/artist/lizzo    
+https://www.imdb.com/de/name/nm6739779/awards/  
+https://www.billboard.com/artist/lizzo/  
+
+The Kooks
+
+https://www.udiscovermusic.com/artist/the-kooks/  
+https://de.wikipedia.org/wiki/The_Kooks  
+https://elpee.jp/artist/The%20Kooks/  
+
+Demi Lovato
+
+https://www.allmusic.com/artist/demi-lovato-mn0000996127  
+https://www.imdb.com/de/name/nm1416215/awards/#ev0004793  
+https://www.billboard.com/artist/demi-lovato/  
+
+The Jonas Brothers
+
+https://www.allmusic.com/artist/jonas-brothers-mn0000548397  
+https://www.imdb.com/de/name/nm2635467/awards/#ev0004793  
+https://www.billboard.com/artist/jonas-brothers/  
+
+Interpol
+
+https://rateyourmusic.com/artist/interpol  
+https://www.imdb.com/de/name/nm1804104/awards/  
+https://www.billboard.com/artist/interpol/  
+
+AWOLNATION
+
+https://www.allmusic.com/artist/awolnation-mn0002641210  
+https://www.billboard.com/artist/awolnation/  
+
+The Parlotones
+
+https://www.allmusic.com/artist/the-parlotones-mn0001545063  
+
+Gloria Trevi
+
+https://www.allmusic.com/artist/gloria-trevi-mn0000950726  
+https://www.billboard.com/artist/gloria-trevi/  
+
+Luis Fonsi
+
+https://rateyourmusic.com/artist/luis-fonsi  
+https://www.imdb.com/de/name/nm1561507/awards/#ev0003172  
+https://www.billboard.com/artist/luis-fonsi/  
+
+Jordan Rakei
+
+https://en.wikipedia.org/wiki/Jordan_Rakei  
+
+Sam Fender
+
+https://www.allmusic.com/artist/sam-fender-mn0003776943  
+https://www.billboard.com/artist/sam-fender/  
+
+Mott the Hoople
+
+https://de.wikipedia.org/wiki/Mott_the_Hoople  
+https://www.billboard.com/artist/mott-the-hoople/  
+
+Crosby, Stills & Nash
+
+https://www.allmusic.com/artist/crosby-stills-nash-mn0000131581  
+https://www.rhino.com/article/once-upon-a-time-at-the-top-of-the-charts-crosby-stills-nash-and-young-so-far  
+
+Snoop Dogg
+
+https://rateyourmusic.com/artist/snoop-dogg  
+https://www.imdb.com/de/name/nm0004879/awards/#ev0004793  
+https://www.billboard.com/artist/snoop-dogg/  
+
+Skrillex
+
+https://rateyourmusic.com/artist/skrillex  
+https://www.imdb.com/de/name/nm4776432/awards/#ev0004793  
+https://www.billboard.com/artist/skrillex/  
+
+Zac Brown Band
+
+https://rateyourmusic.com/artist/zac-brown-band  
+https://www.billboard.com/artist/zac-brown-band/  
+
+Bon Jovi
+
+https://www.allmusic.com/artist/bon-jovi-mn0000069534   
+https://www.imdb.com/de/name/nm1654945/awards/#ev0003172   
+https://www.billboard.com/artist/bon-jovi/  
+
+NSYNC
+
+https://www.allmusic.com/artist/nsync-mn0000516929  
+https://www.imdb.com/de/name/nm1245374/awards/#ev0004793    
+https://www.billboard.com/artist/nsync/  
+
+Meghan Trainor
+
+https://www.allmusic.com/artist/meghan-trainor-mn0002811293  
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Meghan_Trainor  
+https://www.billboard.com/artist/meghan-trainor/  
+
+Janet Jackson
+
+https://rateyourmusic.com/artist/janet-jackson  
+https://www.imdb.com/de/name/nm0001390/awards/#ev0004793  
+https://www.billboard.com/artist/janet-jackson/  
+
+Mary J. Blige
+
+https://www.albumoftheyear.org/artist/898-mary-j-blige/   
+https://www.imdb.com/de/name/nm0004763/awards/#ev0003172    
+https://www.billboard.com/artist/mary-j-blige/  
+
+X	
+
+https://rateyourmusic.com/artist/x  
+https://www.billboard.com/artist/x/  
+
+Rolling Stones
+
+https://rateyourmusic.com/artist/the-rolling-stones  
+https://www.imdb.com/de/name/nm1213869/awards/  
+https://www.billboard.com/artist/the-rolling-stones/  
+Alanis Morissette
+https://www.albumoftheyear.org/artist/2485-alanis-morissette/  
+https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Alanis_Morissette 
+https://www.billboard.com/artist/alanis-morissette/   
+
+## 9.7 Transkript Expertinneninterview Dr. phil. Barbara Hornberger
+
+M: Hallo, Maja Pieszkur hier. 
+
+H: Guten Tag
+
+M: Ich wollte eben anrufen wegen, ich hatte Ihnen ja die Mail geschrieben, wegen dem Interview. Ich dachte, vielleicht können wir einfach uns kurz darüber unterhalten und ob Sie dann vielleicht so einen kleinen Input für uns haben, damit wir ein bisschen weiterkommen.
+Soll ich Ihnen vielleicht einfach mal erklären, worum es genau geht, was wir genau machen? 
+
+H: Ja, ich habe die E-Mail gelesen, aber vielleicht können Sie ja noch ein bisschen mehr dazu sagen. 
+
+M: Ja, also es geht im Grunde darum, dass es eine Lehrveranstaltung ist, in der wir ein Netzwerk visualisieren müssen und ein dazu etwas untersuchen. Und wir haben uns dafür entschieden, eben Verbindungen unter MusikerInnen zu untersuchen, insbesondere inwiefern sich dieses Vor-Acts-Spielen oder das Openers für einen größeren Künstler sein vielleicht dazu beiträgt, dass KünstlerInnen in der Zukunft dann groß werden. Und wir haben dann dafür eben die Top 100 von Spotify untersucht und geguckt, wie die zusammenhängen, ob die vielleicht untereinander schon beieinander Opener gespielt haben. Und genau, auch auf Genres verteilt haben wir uns die Frage gestellt, ob sich das unterscheidet.
+Ich glaube, die Frage ist jetzt, können Sie uns da irgendeinen Input zu geben, vielleicht zu entweder diesem Opener sein für andere Acts, ob das dazu beiträgt oder wie Verbindungen unter Künstlern allgemein sind. Oder vielleicht auch nur dazu, was sind vielleicht Voraussetzungen, dass jemand erfolgreich werden kann. Okay, also... Es ist ganz viel, sorry.
+
+H: Nein, das macht ja gar nichts, dafür telefonieren wir ja. Genau. Also, ich finde das ist erstmal ein schönes Projekt.
+Und ich bin, als ich Ihren E-Mail auch gelesen habe, dachte ich, wie sind Sie denn jetzt auf mich gekommen? Weil ich daran ja gar nicht arbeite.
+
+M: Ich muss sagen, ich habe tatsächlich ganz viele MusikwissenschaftlerInnen ganz wild rumgegoogelt, weil es ist tatsächlich sehr, sehr schwierig, bei dem Thema jemanden zu finden, der genau dazu Auskunft geben kann. Also wir haben uns quasi an alle Stränge geklammert, die wir so gefunden haben und haben einfach alle möglichen MusikwissenschaftlerInnen gefragt. Genau, und so bin ich auch auf Sie gekommen. 
+
+H: Verstehe. 
+
+M: Genau, unsere Hoffnung ist halt einfach, dass wir vielleicht von jedem so einen kleinen Input kriegen und dann daraus ein großes Bild zusammensetzen können.
+
+H: Also, ich kann Ihnen überhaupt nichts dazu sagen, ob die Tatsache, dass jemand Opener ist oder oft Opener ist oder Opener bei besonders bekannten Leuten ist, irgendeinen Impact hat auf die Karriere. Mir ist auch keine Forschung bekannt, die das jemals gemessen hätte. 
+
+M: Ja, haben wir auch nichts dazu gefunden.
+
+H: Das ist eine super spannende Frage. Ja. Aber da kann ich Ihnen überhaupt keine Antwort zu geben.
+Ich weiß, dass das aus der Perspektive von NachwuchsmusikerInnen tatsächlich eine Hoffnung ist und vielleicht auch etwas, was die untereinander sagen, dass das was bringt. Aber ich kann das nicht verifizieren. 
+M: Das ist vollkommen in Ordnung, darum geht es ja in erster Linie auch gar nicht, sondern uns interessieren ja auch ganz viele andere Sachen.
+Also, das ist unsere Hauptfrage, aber wir haben uns ja auch andere Fragen gestellt, ob das vielleicht mit Genres irgendwie zusammenhängt oder wie KünstlerInnen generell zusammenhängen, wie vielleicht auch Zusammenarbeiten unter denen ihre Karriere vorantreiben. 
+
+H: Genau, und damit kann man jetzt eigentlich, und dazu habe ich nicht gearbeitet, ich kenne nur ein bisschen was dazu, also der Begriff, der mir da als erstes einfällt, ist dieses Music Ecosystem. Also ein musikalisches Ökosystem.
+Dazu wurde in Großbritannien, Schweden und jeden Niederlanden, glaube ich, auch schon einiges publiziert, in den USA vermutlich auch. Und in Deutschland hat Carsten Winter dazu gearbeitet. Er ist in Hannover.
+Und dieses Verständnis vom Music Ecosystem ist aber eines, dass das eigentlich nicht nur die Bands, sondern alle Player in diesem musikalischen Setting in den Blick nimmt. Also auch JournalistInnen, auch Radiostationen, auch Kulturpolitiker, die halt Räume frei machen und all diese Sachen. Und da kann man schon sagen, wenn so ein musikalisches Ökosystem gut funktioniert, und gut funktionieren heißt, dass sozusagen alle dazu beitragen, dass sich das System insgesamt verbessert, dann steigen die Chancen für die entsprechende Stadt oder den entsprechenden Ort und für die Leute in diesem Ort eben auch.
+Das kann man sagen. Da kann man sich auch Forschung angucken zu Festivals, zu Agency Festivals, zu diesen ganzen City of Music, UNESCO-Städten und so. Dazu gibt es ein bisschen was.
+
+M: Das heißt, irgendwo ist es auch ortsabhängig, ob jemand erfolgreich wird. 
+
+H: Genau. Es hängt ein bisschen davon ab, wie die Bedingungen sind.
+Und die Bedingungen sind halt viel mehr als, die Ausbildung habe ich und da und da kann ich spielen, sondern die Bedingungen sind natürlich auch immer, welche Zugänge habe ich zu welchen Labels, zu welchen Festivals. Also was man schon sehen kann, das ist, dass zum Beispiel das Spielen auf bestimmten Showcases manchmal dazu führt, dass Leute eben wirklich einen Karrieresprung machen. Weil die Showcases in diesen Agency Festivals, Reeperbahn-Festivals oder sowas, da ist halt die Branche und das kann sozusagen dazu führen, dass man mehr wahrgenommen wird.
+Und natürlich geht es bei sowas wie den musikalischen Karrieren auch um Aufmerksamkeit und Wahrnehmung. Wenn ich gar nicht erst auftaucht in einer bestimmten Öffentlichkeit, dann habe ich keine Karriere. 
+
+M: Heißt das, dass es über Festivals besser funktioniert oder vermutlich besser funktioniert als jetzt bei einem einzelnen Künstler? 
+
+H: Zumindest ist das eine Lage, zu der wir Daten haben.
+Okay, ja gut, klar. Also bei der anderen, sozusagen diese Solokarriere, natürlich gibt es die auch. Es gibt ja zu jeder Regel eine Ausnahme.
+Und manchmal auch nicht nur eine. Aber man kann eben schon sagen, dass Showcases und Festivals spielen eine Aufmerksamkeits-Turbo ist, wenn es gut läuft. Und darüber Karrieren potenziell angeschoben werden können.
+
+M: Okay, interessant. Würden Sie sagen, da gibt es eine Musikrichtung, bei der das eher funktioniert als bei anderen? Oder eine Hauptmusikrichtung? 
+
+H: Das ist schwer zu sagen, weil die meisten dieser Festivals, die ich kenne, gar nicht so Genre festgelegt sind. Ich war zweimal auf der About Pop in Stuttgart.
+Das ist ja auch so ein Agency-Festival. Da hatte ich den Eindruck, dass die eigentlich sehr offen sind für verschiedene. Ich habe da Elektro- und Dance-Musik gesehen, ich habe Hip-Hop-Sachen gesehen, ich habe Songwriter gesehen, ich habe Normal-Pop gesehen.
+Ich habe aber auch Old-School-Künstler wie Andreas Dorau gesehen. Das ist sehr breit. Das Einzige, was ich nicht gesehen habe, war Heavy Metal.
+Aber das kann auch daran liegen, dass ich gerade nicht in der Nähe war. Creep-Hop-On ist auch sehr breit. Die Most Wanted, die jetzt gerade in Berlin startet, ist auch sehr breit.
+Das sind alles nicht Genre-Festivals, weil das ist nicht deren Job. Diese Agency-Festivals sind eigentlich Festivals, die Leute unterschiedlicher Art in Kontakt bringen wollen, die eigentlich die ganze Zeit dieses Ökosystem bedienen und die nicht so sehr ein Szenentreff sind. Die Szenen werden dafür zu klein.
+Das kann aber sein, dass in sehr großen Szenen, wie z.B. der Metal-Szene, das weiß ich aber nicht, das ist eine Vermutung, dass in so einer Metal-Szene der Aufstieg ein bisschen anders funktioniert, weil die Community so fix ist. Die verstehen sich ja als eine eigene Community. Da kann ich mir vorstellen, wenn jemand bei einer Band im Opener spielt, über eine ganze Tour, dass der dann schon über diese Bekanntheit mitsurft.
+Das ist aber auch ein Unterschied, ob man während einer ganzen Tour oder in einer halben Tour ein halbes Jahr oder ein Jahr die Vorband macht und einfach komplett mitgeht. Das sind ja meistens auch relativ bekannte Künstler, die solche Touren überhaupt machen. Oder ob so ein bisschen bekannte Leute ein Act für zwei Konzerte mal engagieren, weil man da in der Nähe ist. Das bringt fast nie irgendwas. 
+
+M: Das haben wir tatsächlich auch so kodiert, dass wir bei allen auch geschaut haben, wie viele Stops haben sie mitgemacht und war die Tour international oder nur national. Weil das vermutlich auch einen Unterschied macht, wie oft man mit dabei ist.
+
+H: Ja, unbedingt. 
+
+M: Würden Sie sagen, es gibt irgendwelche Faktoren, die viel ausschlaggebender sind als diese Live-Shows für Erfolg? 
+
+H: Wissen Sie, es gibt die Frage nach, wie man erfolgreich wird, die Ihnen niemand beantworten kann. Wenn ihn das jemand beantworten kann, ist er erfolgreich und sitzt in New York irgendwo über dem 50.
+Stock und kann Sie nicht anrufen. In der Musikindustrie machen nach wie vor über 80% der Leute, die den Vertrag nehmen, Verluste. Das heißt, wenn die könnten, würden sie es anders machen.
+Die können nicht. Also, musikalischer Erfolg ist nicht planbar. Das vergisst man immer.
+Aber man kann eigentlich sagen, dass zwischen 84 und 87% der Acts, die da unter Vertrag genommen werden, faktisch Verluste machen. Dann gibt es noch mal so 10%, die ungefähre Kosten einspielen. Und den Rest, die gesamten Gewinne, hängen von 3-4% ab, die Topstars sind.
+Und die finanzieren den Rest. Also Beyonce oder Max Giesinger oder wie die alle heißen, die finanzieren den Rest.
+Und das bedeutet aber, der Erfolg ist die Ausnahme. Und zwar die große Ausnahme. Die Mega-Ausnahme.
+Und dann gibt es natürlich eine Menge Leute, die so erfolgreich gar nicht sind, sondern die ihre Kosten einspielen, die deswegen auch beim Label so gelitten sind und ihre Verträge behalten oder die längst selbst veröffentlichen. Aber die werden natürlich nicht reich. Ich hatte immer wieder mal mit Leuten zu tun aus der Branche.
+Und das funktioniert für die meisten Bands supergut, bis die Leute so um die 30, 35 sind. Und wenn die anfangen, Familie zu kriegen, die sie ernähren müssen, dann reicht das Geld nicht mehr. Das ist der Punkt, wo die Leute aufhören mit den Bands.
+Weil man dann eben nicht mehr so viel Geld hat. Man kann nicht mehr sagen, es reicht für ein WG-Zimmer oder für eine kleine Einzimmerwohnung und für mich alleine. Sondern dann geht es plötzlich um Absicherung, um größere Wohnungen, um all das.
+Und dafür reicht es dann halt oft nicht. Das kann man sagen, dass das so ein Alter ist, an dem Bands aufgeben. Wenn es halt okay läuft bis dahin.
+Die Bands haben oft 10, 15 Jahre eine okaye Karriere gemacht. Und dann ist irgendwann sozusagen eine Schallmauer erreicht und es geht nicht weiter. Das ist relativ typisch.
+Und es gibt eben auch Bands, die total wichtig waren und ein großes Renommee haben. Ich denke jetzt z.B. an die deutsche Welle-Band Fehlhaben. Das ist eine ikonische Band.
+Und von denen hat kein einziger auch nur einen Tag seines Lebens von Musik gelebt. Die hatten eine Job. Ganz normale Jobs.
+
+M: Waren die aber so stereotypisch bekannt? 
+
+H: Das war halt... Können Sie googeln. Fehlhaben gilt manchen heute noch als eine der wichtigsten deutschen Bands ever. So innovativ und einflussreich und Kritikerliebling usw.
+Aber die haben natürlich nie so viele Platten verkauft, dass sie davon hätten leben können. 
+
+M: Ist das die Haupteinnahmequelle? Oder wären das eher die Konzerte? 
+
+H: Früher war das die Haupteinnahmequelle. Inzwischen sind Alben eigentlich nur noch oder überhaupt Track-Veröffentlichungen nur noch Werbematerial für Tours.
+
+M: Spotify zahlt ja glaube ich nicht so gut.
+
+H: Bei Spotify kriegt man faktisch nichts. Das ist wirklich nicht der Rede wert. Das Live-Geschäft ist das, was sozusagen das Geld einbringen muss.
+
+Das Live-Geschäft ist aber teuer. Man braucht ja nicht nur die Musiker, sondern man braucht die Techniker, man braucht das Equipment, man muss das Fahrzeug haben, man muss die Hotelzimmer haben. Selbst wenn man es bescheiden angehen lässt, haben mir mal Leute gesagt, kann man eigentlich nicht mehr unter 20 Euro pro Karte nehmen, wenn man gewinnbringend arbeiten will an so einem Abend.
+Und das sind die meisten Leute nicht bereit, für eine unbekannte Band zu zahlen.
+
+M: Ist das aber vielleicht, wo dieses Opener-Sein eben reinkommt? Dass man dann keine unbekannte Band mehr ist. 
+
+H: Genau.
+Deswegen ist es oft interessant, dass man vor Ort spielt. Dann muss man nicht noch einen Bulli mieten. Die Technik ist schon da, die Location ist gebucht, das Venue ist fertig.
+Das ist alles super für Newcomer-Bands. Deswegen spielen die da auch, weil sie auch Routine haben wollen, weil es attraktiv ist, vor einem großen Publikum zu spielen. Da ist eine größere Band, man hat da mehr Zuschauende, man verkauft vielleicht hinterher auch ein bisschen was.
+Das ist super. Es wird sicher Einzelfälle geben, wo das auch eine Karriere anschiebt. Aber es sind letztlich die schönen Ausnahmen.
+
+M: Es ist wahrscheinlich eher punktueller Erfolg, wo man dann ganz kurz erfolgreicher und mehr bekannt ist. Dann klingt das alles wieder ab, wenn man nicht mehr auf Tour ist.
+
+H: Genau, weil man muss immer sofort nachlegen. Früher haben die Leute ein Album gemacht, dann haben sie eine Tour gemacht, dann war Pause, dann haben sie das nächste Album gemacht. 
+Inzwischen müssen die, um kontinuierlich zu verdienen, jedes Jahr die ganze Zeit live spielen. Wer kann das schon? 
+
+M: Wie würden Sie den künstlerischen Erfolg definieren? Wir haben uns mit der Definition ganz schwergetan und haben auch z.B. die Billboard 100 und 200, ob man darin vorgekommen ist, welche Platzierung man hatte, ob man irgendetwas gewonnen hat, genommen.
+
+H: Ich würde sagen, es gibt 2 Sorten von Erfolg. Die sind manchmal miteinander verbunden und manchmal nicht. Das eine ist wirklich der ökonomische Erfolg.
+Das ist das, was man mit Charts und Umsätzen messen kann. Oder mit Zahlen. Oder mit Streams, mit Abrufzahlen, mit Klicks.
+Das ist ein ökonomischer Erfolg. Und das andere ist ein ästhetischer Erfolg. Also im Sinne von, habe ich einen Impact? Habe ich andere Bands beeinflusst? Bin ich eine wichtige Bezugsgröße für andere Musiker? Das ist sozusagen ein künstlerischer, künstler-künstlerischer Erfolg.
+Und manchmal ist es so, dass Leute beides haben. Die Beatles sind sicher ein gutes Beispiel. Aber von der berühmten Band Velvet Underground hat man immer gesagt, die haben nur 300 Platten verkauft.
+Aber von den 300 Leuten hat jeder eine eigene Band gegründet. Ja, voll. Die sind mit dieser 1. Platzierung wahrlich nicht reich geworden.
+
+Aber zweifelsohne ist das auch eine Art Erfolg. Das ist ein Spannungsverhältnis. Ich glaube, man kann das nicht abschließend entscheiden.
+Sondern man muss sagen, wir definieren das für unsere Arbeit. 
+
+## 9.8 Spotify Top 100 nach “monthly listeners” (Stand: 23.07.26)
+
+Diese Auflistung zeigt die Top 100 der Spotify-Künstler:innen, sortiert nach monatlichen Hörer:innen. Sie enthält Informationen über die aktuelle Platzierung jedes Künstlers/ jeder Künstlerin und die monatlichen Hörer:innen.
+
+Bruno Mars: 130.665.724
+
+Justin Bieber: 123.866.215
+
+
+The Weeknd: 112.866.215
+
+Rihanna: 110.748.263
+
+Shakira: 102.993.750
+
+Michael Jackson: 102.258.309
+
+Taylor Swift: 101.258.309
+
+Bad Bunny: 98.421.585
+
+Lady Gaga: 97.598.711
+
+Ariana Grande: 93663942
+
+Coldplay: 92.150.715
+
+Drake: 91.647.790
+
+Katy Perry: 91.381.795
+
+Pitbull: 87.560.499
+
+David Guetta: 87.128.013
+
+Ed Sheeran: 83.136.495
+
+Calvin Harris: 80.502.694
+
+Maroon5: 79.434.140
+
+Billie Eilish: 77.592.308
+
+J Balvin: 71.824.821
+
+Eminem: 70.776.320
+
+Kanye West: 69.241.912
+
+Olivia Rodrigo: 68.518.768
+
+Sia: 68.311.136
+
+Dua Lipa: 67.460.040
+
+Kendrick Lamar: 67.354.956
+
+Sza: 66.334.411
+
+Black Eyed Peas: 66.131.959
+
+Daddy Yankee: 65.510.345
+
+Harry Styles: 64.213.153
+
+Lana Del Rey: 62.608.894
+
+Sean Paul: 62.342.194
+
+Beyoncé: 61.233.482
+
+Zara Larsson: 61.172.908
+
+Post Malone: 60.914.013
+
+Sabrina Carpenter: 60.809.913
+
+Tame Impala: 59.693.027
+
+Travis Scott: 58.910.338
+
+Chris Brown: 58.576.954
+
+Miley Cyrus: 57.715.404
+
+Justin Timberlake: 56.692.573
+
+Sombr: 56.490.387
+
+Dominic Fike: 56.490.387
+
+Madonna: 55.872.023
+
+Burna Boy: 55.272.197
+
+Linkin Park: 55.114.620
+
+Shawn Mendes: 54.762.317
+
+Sam Smith: 54.462.150
+
+Adele: 54.393.843
+
+Arijit Singh: 54.359.160
+
+Khalid: 53.575.444
+
+Doja Cat: 53.564.185
+
+Future: 53.395.560
+
+Halsey: 53.285.791
+
+Marshmello: 53.107.313
+
+Imagine Dragons: 52.947.881
+
+Jennifer Lopez: 52.940.496
+
+Karol G: 52.636.600
+
+Elton John: 52.636.211
+
+Arctic Monkeys: 52.316.694
+
+Ellie Goulding: 52.252.136
+
+Shreya Ghoshal: 52245474
+
+Olivia Dean: 52019177
+
+Rauw Alejandro: 51.540.944
+
+Queen: 51.106.288
+
+Fleetwood Mac: 50.927.710
+
+Ozuna: 50.884.448
+
+The Chainsmokers: 50.847.862
+
+Alicia Keys: 50.046.061
+
+Pritam: 49.977.715
+
+DJ Snake: 49.896.357
+
+Ne Yo: 49.811.436
+
+JENNIE: 49.270.514
+
+Maluma: 49.009.451
+
+One Republic: 48.777.950
+
+Camila Cabello: 48.358.731
+
+Britney Spears: 47.912.792
+
+Charlie Puth: 47.797.248
+
+Don Omar: 47.707.128
+
+Usher: 47.180.292
+
+A.R. Rahman: 47.065.172
+
+Jay Z: 46.933.821
+
+Red Hot Chili Peppers: 46.816.069
+
+Nicki Minaj: 46.690.230
+
+Fuerza Regida: 45.887.736
+
+Alex Warren: 45.444.061
+
+One Direction: 45.421.328
+
+Peso Pluma: 45.369.656
+
+Farruko: 45.250.185
+
+Lil Wayne: 44.837.933
+
+Kesha: 44.759.046
+
+Diplo: 44.740.843
+
+The Neighbourhood: 44.219.889
+
+Flo Rida: 44.199.886
+
+The Kid LAROI: 44.176.822
+
+Wiz Khalifa: 43.970.403
+
+RAYE: 43.740.855
+
+50 cent: 43.581.191
+
+Don Toliver: 43.354.747
+
+Radiohead: 43.170.834
